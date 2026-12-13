@@ -71,7 +71,7 @@
 		<p>Two threads may read the same old value and overwrite each other&rsquo;s updates.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/concurrency-race-condition.svg" alt="Race condition: with counter at 0, Thread A and Thread B both read 0, both compute 1 locally, then A writes 1 and B overwrites it with 1, so the counter ends at 1 instead of the expected 2 and one increment is lost" style="width:100%;max-width:1000px">
+        <img src="../static/concurrency-race-condition.svg" style="width:100%;max-width:1000px">
     </div>
     <div class="intro">
 		<p>This is a <strong>lost update</strong>, a common concurrency bug.</p>

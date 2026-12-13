@@ -209,7 +209,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>Each bucket contains a singly linked list to handle hash collisions.</p>
     </div>
     <div class="gw-card">
-        <img src="../static/chm-architecture.svg" alt="ConcurrentHashMap with a bucket array; each bucket has its own read-write lock and a linked list of key-value nodes" style="width:100%;max-width:680px;margin:0 auto;display:block">
+        <img src="../static/chm-architecture.svg" style="width:100%;max-width:680px;margin:0 auto;display:block">
         <div class="chm-legend"><span><i style="background:rgba(217,119,6,.12);border-color:#d97706"></i>Bucket lock</span><span><i style="background:rgba(13,148,136,.12);border-color:#0d9488"></i>Key-value node</span></div>
     </div>
     <div class="intro">
@@ -530,7 +530,7 @@ All entries verified successfully</code></pre>
         <p>This improves hash distribution because bucket selection for smaller tables primarily depends on the lower bits.</p>
     </div>
     <div class="gw-card">
-        <img src="../static/chm-hash-spread.svg" alt="Original hash, the hash shifted right by 16 bits, and their XOR, split into higher and lower 16 bits" style="width:100%;max-width:640px;margin:0 auto;display:block">
+        <img src="../static/chm-hash-spread.svg" style="width:100%;max-width:640px;margin:0 auto;display:block">
         <div class="chm-legend"><span><i style="background:rgba(59,130,246,.1);border-color:#3b82f6"></i>Higher 16 bits</span><span><i style="background:rgba(13,148,136,.1);border-color:#0d9488"></i>Lower 16 bits</span></div>
     </div>
     <div class="intro">
@@ -665,7 +665,7 @@ map.put(<span class="code-number">5</span>, <span class="code-number">500</span>
         <p>Without a lock, the following race condition could occur:</p>
     </div>
     <div class="gw-card">
-        <img src="../static/chm-race.svg" alt="Both threads read head as null, then each sets head to its own node, so Node(1) is lost" style="width:100%;max-width:640px;margin:0 auto;display:block">
+        <img src="../static/chm-race.svg" style="width:100%;max-width:640px;margin:0 auto;display:block">
         <p class="gw-note" style="text-align:center">Without synchronization, one thread can overwrite another thread&rsquo;s insertion.</p>
     </div>
     <div class="intro">
@@ -673,9 +673,9 @@ map.put(<span class="code-number">5</span>, <span class="code-number">500</span>
         <p>Our bucket-level write lock prevents this problem.</p>
     </div>
     <div class="gw-card">
-        <img src="../static/chm-locked-insert.svg" alt="Thread 1 holds the bucket write lock while Thread 2 waits; after Thread 1 releases it, Thread 2 inserts its node" style="width:100%;max-width:640px;margin:0 auto;display:block">
+        <img src="../static/chm-locked-insert.svg" style="width:100%;max-width:640px;margin:0 auto;display:block">
         <div class="gw-panel" style="margin-top:12px">
-            <img src="../static/chm-final-list.svg" alt="Bucket list: head, 5 : 500, 1 : 100, null" style="width:100%;max-width:400px;margin:0 auto;display:block">
+            <img src="../static/chm-final-list.svg" style="width:100%;max-width:400px;margin:0 auto;display:block">
             <p class="gw-note" style="text-align:center">Final result: both entries are preserved.</p>
         </div>
     </div>
@@ -1048,17 +1048,17 @@ merge(key, value, remappingFunction);</code></pre>
     <div class="chm-cards">
         <div class="gw-card">
             <p><strong>Java 7 &mdash; Segment-based locking</strong></p>
-            <img src="../static/chm-java7.svg" alt="Three segment locks, each protecting three buckets" style="width:100%;max-width:600px;margin:0 auto;display:block">
+            <img src="../static/chm-java7.svg" style="width:100%;max-width:600px;margin:0 auto;display:block">
             <p class="gw-note">One segment lock protects multiple buckets.</p>
         </div>
         <div class="gw-card">
             <p><strong>Our implementation &mdash; Bucket-level read-write locks</strong></p>
-            <img src="../static/chm-ours.svg" alt="Six buckets, each with its own read-write lock" style="width:100%;max-width:600px;margin:0 auto;display:block">
+            <img src="../static/chm-ours.svg" style="width:100%;max-width:600px;margin:0 auto;display:block">
             <p class="gw-note">Each bucket has a separate lock. A global read-write lock protects resizing.</p>
         </div>
         <div class="gw-card">
             <p><strong>Java 8+ &mdash; CAS and bin-level synchronization</strong></p>
-            <img src="../static/chm-java8.svg" alt="Six bins, alternating CAS insert and bin monitor; reads generally do not acquire locks" style="width:100%;max-width:600px;margin:0 auto;display:block">
+            <img src="../static/chm-java8.svg" style="width:100%;max-width:600px;margin:0 auto;display:block">
             <p class="gw-note">Empty bins support atomic CAS insertion; occupied bins use synchronization when necessary.</p>
         </div>
     </div>
@@ -1110,7 +1110,7 @@ merge(key, value, remappingFunction);</code></pre>
         <p>The implementation combines six fundamental concepts:</p>
     </div>
     <div class="gw-card">
-        <img src="../static/chm-summary.svg" alt="ConcurrentHashMap combines hashing, separate chaining, AtomicInteger, read-write locks, memory visibility and dynamic resizing" style="width:100%;max-width:600px;margin:0 auto;display:block">
+        <img src="../static/chm-summary.svg" style="width:100%;max-width:600px;margin:0 auto;display:block">
     </div>
     <div class="intro">
         <p>The most important principle behind a <code>ConcurrentHashMap</code> is to <strong>minimize the scope of synchronization while maintaining data consistency and memory visibility</strong>.</p>

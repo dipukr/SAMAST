@@ -69,7 +69,7 @@
         <p class="minor-heading"><strong>Layered Architecture Example — Spring Boot</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="static/softwarearch-layered.svg" alt="Four stacked layers, each pointing down to the next: Controller Layer (REST endpoints and HTTP handling), Service Layer (application and business operations), Repository Layer (database access), Database (persistent storage)" style="width:100%;max-width:360px">
+        <img src="static/softwarearch-layered.svg" style="width:100%;max-width:360px">
     </div>
     <div class="intro">
         <p><strong>Advantages:</strong> Simple organization, separation of concerns, familiar development model.</p>
@@ -265,7 +265,7 @@
         <p>A practical way to organize the work is:</p>
     </div>
     <div class="svg-diagram">
-        <img src="static/softwarearch-relationship.svg" alt="Four stages from top to bottom: Business and technical requirements (features, users, scale, security, availability, constraints); Software Architecture Decisions (component boundaries, architectural styles, dependencies and interfaces, quality attribute strategies); System Design (API and data design, scaling and capacity, infrastructure topology, failure and recovery flows); Detailed Design and Implementation (classes, methods, SQL, configuration, tests, deployment)" style="width:100%;max-width:480px">
+        <img src="static/softwarearch-relationship.svg" style="width:100%;max-width:480px">
     </div>
     <div class="subheading">Real-World Example: E-Commerce System</div>
     <div class="intro">
@@ -291,7 +291,7 @@
         <p><strong>E-Commerce System — High-Level Design</strong>: illustrative service boundaries and request/event paths.</p>
     </div>
     <div class="svg-diagram">
-        <img src="static/softwarearch-ecommerce-hld.svg" alt="Web and mobile clients call a load balancer and API gateway, which routes to Catalog, Order and Payment Spring Boot services, each with its own database. The services publish events to a Kafka event bus through a transactional outbox and relay and an Inventory consumer and a Notification consumer read from it" style="width:100%;max-width:600px">
+        <img src="static/softwarearch-ecommerce-hld.svg" style="width:100%;max-width:600px">
     </div>
     <div class="intro">
         <p>Simplified conceptual diagram. Actual designs also specify authentication, inventory data ownership, service-to-service calls, failure flows and observability.</p>

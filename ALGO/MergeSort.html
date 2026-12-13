@@ -84,7 +84,7 @@
         <p>Consider the following unsorted array:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/merge-original-array.svg" alt="Original array of eight values, 38, 12, 27, 43, 9, 31, 18, 25, at indices 0 to 7" style="width:100%;max-width:560px">
+        <img src="../static/merge-original-array.svg" style="width:100%;max-width:560px">
     </div>
     <div class="intro">
         <p>Our objective is to sort it in ascending order.</p>
@@ -92,7 +92,7 @@
         <p>First, divide the array into two halves. Continue dividing until every subarray contains just one element.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/merge-divide.svg" alt="Divide phase, top to bottom: 38 12 27 43 9 31 18 25 splits into 38 12 27 43 and 9 31 18 25, then into 38 12, 27 43, 9 31 and 18 25, and finally into eight single-element subarrays, the base cases" style="width:100%;max-width:760px">
+        <img src="../static/merge-divide.svg" style="width:100%;max-width:760px">
     </div>
     <div class="intro">
         <p>Once a subarray contains one element, recursion stops because a single element is already sorted.</p>
@@ -101,7 +101,7 @@
         <p>Now we begin merging the smallest subarrays in sorted order.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/merge-merge.svg" alt="Merge phase, bottom to top: single elements merge into 12 38, 27 43, 9 31 and 18 25; these merge into 12 27 38 43 and 9 18 25 31; and these merge into the final sorted array 9 12 18 25 27 31 38 43" style="width:100%;max-width:760px">
+        <img src="../static/merge-merge.svg" style="width:100%;max-width:760px">
     </div>
     <div class="intro">
         <p>The full merge sequence is:</p>
@@ -140,7 +140,7 @@
         <p>For example:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/merge-merge-operation.svg" alt="Merge operation: the left sorted array 12, 27, 38, 43 and the right sorted array 9, 18, 25, 31 combine into the final merged array 9, 12, 18, 25, 27, 31, 38, 43" style="width:100%;max-width:640px">
+        <img src="../static/merge-merge-operation.svg" style="width:100%;max-width:640px">
     </div>
     <div class="intro">
         <p class="minor-heading"><strong>How do we merge?</strong></p>
@@ -378,7 +378,7 @@ mergeSort(arr, temp, mid + <span class="code-number">1</span>, right);</code></p
         <p>The important observation is that the total number of elements processed at each full merge level remains <code>n</code>.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/merge-work-per-level.svg" alt="Merging work per level for n = 8: level 1 merges 4 runs of 2, level 2 merges 2 runs of 4, level 3 merges 1 run of 8; every level processes all 8 elements" style="width:100%;max-width:640px">
+        <img src="../static/merge-work-per-level.svg" style="width:100%;max-width:640px">
     </div>
     <div class="intro">
         <p class="muted small">Every level processes all 8 elements, distributed across progressively larger merged runs.</p>
@@ -453,7 +453,7 @@ mergeSort(arr, temp, mid + <span class="code-number">1</span>, right);</code></p
         <p>Consider employee records sorted by age.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/merge-stability.svg" alt="Stability example: records A (30), B (25), C (30), D (20) sorted stably by age become D (20), B (25), A (30), C (30). A and C both have age 30, and A stays before C" style="width:100%;max-width:560px">
+        <img src="../static/merge-stability.svg" style="width:100%;max-width:560px">
     </div>
     <div class="intro">
         <p class="muted small">A and C both have age 30. A appeared before C originally, and remains before C after sorting.</p>
@@ -834,7 +834,7 @@ Employee[name=Charlie, age=30]</code></pre></div>
         <p>External Merge Sort solves this by splitting the file into chunks that fit in memory, sorting each chunk, writing sorted runs to disk, and then merging those runs using streaming reads.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/merge-external.svg" alt="Simplified external merge sort: a 100 GB input file is split into memory-sized chunks, for example 100 chunks of 1 GB; each chunk is sorted into a run (four representative runs shown); a streaming k-way merge using buffers and a priority queue combines the runs into a 100 GB sorted output file" style="width:100%;max-width:620px">
+        <img src="../static/merge-external.svg" style="width:100%;max-width:620px">
     </div>
     <div class="intro">
         <p>Only small portions of the sorted runs need to reside in RAM during merging. This is a major reason that merge-based algorithms are foundational to large-scale data processing.</p>

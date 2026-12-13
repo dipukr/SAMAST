@@ -67,7 +67,7 @@
         <p>Insertion Sort works exactly the same way.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/insertion-example.svg" alt="Example of Insertion Sort in ascending order: in the array 7, 3, 8, 2, 6, 4, 5 the first element, 7, forms the sorted portion; each next element is inserted in its correct place, giving 2, 3, 4, 5, 6, 7, 8" style="width:100%;max-width:640px">
+        <img src="../static/insertion-example.svg" style="width:100%;max-width:640px">
     </div>
     <div class="intro">
         <p>An array is conceptually divided into two portions:</p>
@@ -110,61 +110,61 @@
         <p>Consider:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/insertion-dry-array.svg" alt="The array to sort: 7, 3, 8, 2, 6, 4, 5 at indices 0 to 6" style="width:100%;max-width:700px">
+        <img src="../static/insertion-dry-array.svg" style="width:100%;max-width:700px">
     </div>
     <div class="intro">
         <p>We'll sort it into ascending order.</p>
         <p class="minor-heading"><strong>Initial state</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/insertion-dry-initial.svg" alt="Initial state: in 7 | 3, 8, 2, 6, 4, 5 the vertical separator follows index 0, so 7 alone is the sorted portion and the rest is unsorted" style="width:100%;max-width:700px">
+        <img src="../static/insertion-dry-initial.svg" style="width:100%;max-width:700px">
     </div>
     <div class="intro">
         <p>The vertical separator <code>|</code> distinguishes the sorted and unsorted portions.</p>
         <p class="minor-heading"><strong>Pass 1: Insert 3</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/insertion-dry-pass1.svg" alt="Pass 1, key 3: start with 7 | 3, 8, 2, 6, 4, 5. Compare 7 &gt; 3, true. Shift 7 right: 7, 7, 8, 2, 6, 4, 5. Insert 3: 3, 7 | 8, 2, 6, 4, 5" style="width:100%;max-width:700px">
+        <img src="../static/insertion-dry-pass1.svg" style="width:100%;max-width:700px">
     </div>
     <div class="intro">
         <p>Now the first two elements are sorted.</p>
         <p class="minor-heading"><strong>Pass 2: Insert 8</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/insertion-dry-pass2.svg" alt="Pass 2, key 8: start with 3, 7 | 8, 2, 6, 4, 5. Compare 7 &gt; 8, false. No shifting required. Result: 3, 7, 8 | 2, 6, 4, 5" style="width:100%;max-width:700px">
+        <img src="../static/insertion-dry-pass2.svg" style="width:100%;max-width:700px">
     </div>
     <div class="intro">
         <p>This shows why Insertion Sort performs efficiently on already sorted or nearly sorted arrays.</p>
         <p class="minor-heading"><strong>Pass 3: Insert 2</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/insertion-dry-pass3.svg" alt="Pass 3, key 2: start with 3, 7, 8 | 2, 6, 4, 5. 8 &gt; 2, shift 8: 3, 7, 8, 8, 6, 4, 5. 7 &gt; 2, shift 7: 3, 7, 7, 8, 6, 4, 5. 3 &gt; 2, shift 3: 3, 3, 7, 8, 6, 4, 5. Insert 2 at index 0: 2, 3, 7, 8 | 6, 4, 5" style="width:100%;max-width:700px">
+        <img src="../static/insertion-dry-pass3.svg" style="width:100%;max-width:700px">
     </div>
     <div class="intro">
         <p>Notice that the original value <code>2</code> was saved in <code>key</code>, so it isn't lost when <code>8</code> is copied over its original position.</p>
         <p class="minor-heading"><strong>Pass 4: Insert 6</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/insertion-dry-pass4.svg" alt="Pass 4, key 6: start with 2, 3, 7, 8 | 6, 4, 5. 8 &gt; 6, shift 8: 2, 3, 7, 8, 8, 4, 5. 7 &gt; 6, shift 7: 2, 3, 7, 7, 8, 4, 5. 3 &gt; 6 is false, stop. Insert 6: 2, 3, 6, 7, 8 | 4, 5" style="width:100%;max-width:700px">
+        <img src="../static/insertion-dry-pass4.svg" style="width:100%;max-width:700px">
     </div>
     <div class="intro">
         <p class="minor-heading"><strong>Pass 5: Insert 4</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/insertion-dry-pass5.svg" alt="Pass 5, key 4: start with 2, 3, 6, 7, 8 | 4, 5. Shift 8, 7, 6 right. Insert 4 after 3: 2, 3, 4, 6, 7, 8 | 5" style="width:100%;max-width:700px">
+        <img src="../static/insertion-dry-pass5.svg" style="width:100%;max-width:700px">
     </div>
     <div class="intro">
         <p class="minor-heading"><strong>Pass 6: Insert 5</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/insertion-dry-pass6.svg" alt="Pass 6, key 5: start with 2, 3, 4, 6, 7, 8 | 5. Shift 8, 7, 6 right. Insert 5 after 4: 2, 3, 4, 5, 6, 7, 8, fully sorted" style="width:100%;max-width:700px">
+        <img src="../static/insertion-dry-pass6.svg" style="width:100%;max-width:700px">
     </div>
     <div class="intro">
         <p>The entire array is now sorted.</p>
         <p class="minor-heading"><strong>Summary of all passes</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/insertion-dry-summary.svg" alt="Summary of all passes: initial 7, 3, 8, 2, 6, 4, 5; pass 1 key 3 gives 3, 7, 8, 2, 6, 4, 5; pass 2 key 8 gives 3, 7, 8, 2, 6, 4, 5; pass 3 key 2 gives 2, 3, 7, 8, 6, 4, 5; pass 4 key 6 gives 2, 3, 6, 7, 8, 4, 5; pass 5 key 4 gives 2, 3, 4, 6, 7, 8, 5; pass 6 key 5 gives 2, 3, 4, 5, 6, 7, 8" style="width:100%;max-width:700px">
+        <img src="../static/insertion-dry-summary.svg" style="width:100%;max-width:700px">
     </div>
     <div class="intro">
         <p>For an array of <code>n</code> elements, conventional Insertion Sort performs exactly <strong><code>n - 1</code> outer-loop passes</strong>, although some passes require no shifting.</p>
@@ -315,7 +315,7 @@ i = 4 → Compare 4 &gt; 5 → false</code></pre></div>
         <p class="math-display"><span class="math" data-tex="\boxed{T_{\text{average}}(n)=\Theta(n^2)}" data-display="1">\boxed{T_{\text{average}}(n)=\Theta(n^2)}</span></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/insertion-shifts-chart.svg" alt="Line chart of shifts against array size n: expected shifts for a random permutation (average) are 22.5, 95, 390, 885, 1,580 and 2,475 for n = 10, 20, 40, 60, 80 and 100; worst-case shifts for reverse order are 45, 190, 780, 1,770, 3,160 and 4,950. Both curves grow quadratically" style="width:100%;max-width:760px">
+        <img src="../static/insertion-shifts-chart.svg" style="width:100%;max-width:760px">
     </div>
     <div class="intro">
         <p class="muted small">These are theoretical shift counts, not measured execution times. Both curves grow quadratically.</p>

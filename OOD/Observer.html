@@ -66,7 +66,7 @@
         <p>Instead of invoking specific components, the <code>Order</code> class maintains a collection of objects implementing a common <code>OrderObserver</code> interface. Whenever its status changes, it notifies all registered observers.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/observer-order.svg" alt="When its status changes, the Order subject calls notify() on the Email, Dashboard and Audit observers, which send a notification, refresh the UI and record the change" style="width:100%;max-width:640px">
+        <img src="../static/observer-order.svg" style="width:100%;max-width:640px">
     </div>
     <div class="intro">
         <p>Each observer implements the same interface but performs its own action.</p>
@@ -271,11 +271,11 @@ Audit: Order ORD-101 changed from SHIPPED to DELIVERED</code></pre></div>
     <div class="scenario-layout scenario-layout-equal">
         <div>
             <div class="intro"><p><strong>Push Model</strong><br>The subject sends relevant data directly to its observers when notifying them.</p></div>
-            <div class="svg-diagram"><img src="../static/observer-push.svg" alt="Push model: the Subject pushes the event data to the Observer, which uses the received data" style="width:100%;max-width:380px"></div>
+            <div class="svg-diagram"><img src="../static/observer-push.svg" style="width:100%;max-width:380px"></div>
         </div>
         <div>
             <div class="intro"><p><strong>Pull Model</strong><br>The subject notifies observers, which then retrieve the required information.</p></div>
-            <div class="svg-diagram"><img src="../static/observer-pull.svg" alt="Pull model: the Subject notifies the Observer, which then reads the data by calling the subject getters" style="width:100%;max-width:380px"></div>
+            <div class="svg-diagram"><img src="../static/observer-pull.svg" style="width:100%;max-width:380px"></div>
         </div>
     </div>
     <div class="intro">

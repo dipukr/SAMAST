@@ -76,7 +76,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p class="minor-heading"><strong>End-to-end request path</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/latency-request-path.svg" alt="End-to-end request path: Client / Browser, Load Balancer 5 ms, API Gateway 10 ms, Order Microservice 25 ms, Database 35 ms, then additional network and return path 45 ms" style="width:100%;max-width:400px">
+        <img src="../static/latency-request-path.svg" style="width:100%;max-width:400px">
     </div>
     <div class="intro">
         <p>Illustrative client-observed latency: <strong>120 ms</strong> (5 + 10 + 25 + 35 + 45 ms).</p>
@@ -415,7 +415,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>A cache-aside design works like this:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/latency-cache-aside.svg" alt="Cache-aside: an incoming request checks the cache; on a hit it returns cached data; on a miss it queries the database, populates the cache and returns the database result" style="width:100%;max-width:520px">
+        <img src="../static/latency-cache-aside.svg" style="width:100%;max-width:520px">
     </div>
     <div class="intro">
         <p>Caching is most useful for frequently accessed data with acceptable freshness requirements. It introduces cache invalidation, memory use and consistency considerations.</p>
@@ -506,7 +506,7 @@ Order Service
         <p>Retries can also create a feedback loop:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/latency-retry-loop.svg" alt="Retry feedback loop: high traffic causes timeouts, timeouts cause more retries, retries create more load and more load raises traffic again" style="width:100%;max-width:420px">
+        <img src="../static/latency-retry-loop.svg" style="width:100%;max-width:420px">
     </div>
     <div class="intro">
         <p>An overloaded service can become even more overloaded when callers retry aggressively.</p>
@@ -523,7 +523,7 @@ Order Service
         <p>In a production system, latency should be monitored at several levels.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/latency-observability.svg" alt="Latency observability pipeline: Spring Boot emits metrics and traces to an OpenTelemetry collector, which sends them to an observability backend that feeds P50, P95 and P99 monitoring dashboards" style="width:100%;max-width:640px">
+        <img src="../static/latency-observability.svg" style="width:100%;max-width:640px">
     </div>
     <div class="intro">
         <p>Conceptual pipeline — metrics and traces may use different exporters and storage backends.</p>

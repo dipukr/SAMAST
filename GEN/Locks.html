@@ -792,7 +792,7 @@ lock.lock();
     </div>
     <div class="gw-card gw-vflow">
         <p class="gw-label" style="margin:0">Lost update: two threads increment the same counter</p>
-        <img src="../static/locks-lost-update.svg" alt="Two threads read the same counter value, both add one and both write back, so one increment is lost" style="width:100%;max-width:560px;margin:0 auto;display:block">
+        <img src="../static/locks-lost-update.svg" style="width:100%;max-width:560px;margin:0 auto;display:block">
     </div>
     <div class="intro">
         <p>A simple fix is <code>AtomicInteger</code>:</p>
@@ -1199,7 +1199,7 @@ worker.join();
     </div>
     <div class="gw-card gw-vflow">
         <p class="gw-label" style="margin:0">Conceptual Java thread lifecycle</p>
-        <img src="../static/locks-thread-lifecycle.svg" alt="Java thread states: NEW, RUNNABLE, BLOCKED, WAITING, TIMED_WAITING and TERMINATED, with the transitions between them" style="width:100%;max-width:560px;margin:0 auto;display:block">
+        <img src="../static/locks-thread-lifecycle.svg" style="width:100%;max-width:560px;margin:0 auto;display:block">
         <p class="gw-note" style="margin:0">The arrows are conceptual, not an exhaustive state-transition diagram. RUNNABLE includes threads running or ready for CPU execution.</p>
     </div>
     <div class="intro">
@@ -2990,7 +2990,7 @@ waiter.join();
         <p class="minor-heading"><strong>7.1 The executor hierarchy</strong></p>
     </div>
     <div class="gw-card gw-vflow">
-        <img src="../static/locks-executor-hierarchy.svg" alt="Executor interface hierarchy: Executor, ExecutorService, ScheduledExecutorService and their implementations" style="width:100%;max-width:560px;margin:0 auto;display:block">
+        <img src="../static/locks-executor-hierarchy.svg" style="width:100%;max-width:560px;margin:0 auto;display:block">
         <p class="gw-note" style="margin:0">Conceptual hierarchy. <code>ThreadPoolExecutor</code> is an implementation, not a direct subinterface; <code>ScheduledThreadPoolExecutor</code> extends it. In Java 27, <code>ForkJoinPool</code> also implements <code>ScheduledExecutorService</code>.</p>
     </div>
     <div class="intro">

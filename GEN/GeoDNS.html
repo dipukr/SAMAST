@@ -67,7 +67,7 @@ document.addEventListener("DOMContentLoaded", function () {
     <div class="title">GeoDNS (Geographic DNS)</div>
 
     <div class="section-diagram">
-        <img src="../static/geodns-use-cases.svg" alt="GeoDNS use cases: content delivery networks, online services and apps, e-commerce websites and online gaming platforms, each directing users to the nearest server to reduce latency" style="width:100%">
+        <img src="../static/geodns-use-cases.svg" style="width:100%">
     </div>
 
     <div class="intro">
@@ -79,11 +79,11 @@ document.addEventListener("DOMContentLoaded", function () {
     <div class="subheading">1. Traditional DNS vs GeoDNS</div>
     <div class="intro"><p class="minor-heading"><strong>Traditional DNS</strong></p></div>
     <div class="svg-diagram">
-        <img src="../static/geodns-traditional.svg" alt="Users in India, the USA and Germany all query the DNS server for example.com and receive the same IP, 192.0.2.10, of the US data center" style="width:100%;max-width:620px">
+        <img src="../static/geodns-traditional.svg" style="width:100%;max-width:620px">
     </div>
     <div class="intro"><p class="minor-heading"><strong>GeoDNS</strong></p></div>
     <div class="svg-diagram">
-        <img src="../static/geodns-routing.svg" alt="Users in India, the USA and Germany query a GeoDNS server with location-based routing, which sends India to Mumbai 192.0.2.20 in Asia, the USA to Virginia 192.0.2.10 in America and Germany to Frankfurt 192.0.2.30 in Europe" style="width:100%;max-width:620px">
+        <img src="../static/geodns-routing.svg" style="width:100%;max-width:620px">
     </div>
     <div class="intro">
         <p class="gw-small">Conceptual DNS resolution. GeoDNS returns region-specific IP addresses; application traffic subsequently goes to those addresses.</p>
@@ -105,7 +105,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>Suppose a user in India accesses <code>api.example.com</code>.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/geodns-resolution.svg" alt="Sequence between the client in India, the recursive DNS resolver and the authoritative GeoDNS: 1. resolve domain, 2. DNS query, 3. location lookup maps the IP address to India, applies the routing policy and selects the Mumbai endpoint, 4. and 5. 192.0.2.20 is returned, then the client connects to the Mumbai server" style="width:100%;max-width:700px">
+        <img src="../static/geodns-resolution.svg" style="width:100%;max-width:700px">
     </div>
     <div class="intro">
         <p class="gw-small">DNS resolution sequence on a cache miss, with root and TLD lookups omitted for simplicity.</p>
@@ -126,7 +126,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>The authoritative DNS server normally receives the IP address of the recursive DNS resolver, not the actual client's IP address.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/geodns-resolver-ip.svg" alt="Client in India sends its query through a DNS resolver in India to the authoritative GeoDNS; only the resolver IP is visible to GeoDNS" style="width:100%;max-width:620px">
+        <img src="../static/geodns-resolver-ip.svg" style="width:100%;max-width:620px">
     </div>
     <div class="intro">
         <p>GeoDNS uses an IP geolocation database to estimate the resolver's location.</p>
@@ -155,7 +155,7 @@ Client subnet (ECS):    203.0.113.0/24</code></pre></div>
             <label class="gw-radio"><input type="radio" name="geo-user" value="3"> Japan</label>
             <label class="gw-radio"><input type="radio" name="geo-user" value="4"> France</label>
         </div>
-        <div class="geo-fig"><img src="../static/geodns-sim-0.svg" alt="Client in India: GeoDNS for api.example.com selects Mumbai 192.0.2.20; Virginia, Frankfurt and Tokyo stay on standby"></div>
+        <div class="geo-fig"><img src="../static/geodns-sim-0.svg"></div>
         <div class="gw-cols2">
             <div class="gw-stat"><p class="gw-k">Resolved IP address</p><p class="gw-v good" data-o="ip">192.0.2.20</p></div>
             <div class="gw-stat"><p class="gw-k">Destination</p><p class="gw-v" data-o="dest">Mumbai</p></div>
@@ -171,7 +171,7 @@ Client subnet (ECS):    203.0.113.0/24</code></pre></div>
         <p>Consider a globally distributed e-commerce application developed using Spring Boot microservices.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/geodns-microservices.svg" alt="Global users of api.shop.com go through GeoDNS to one of three regions, Asia, America and Europe, each with its own load balancer, API gateway, Spring Boot microservices and database" style="width:100%;max-width:620px">
+        <img src="../static/geodns-microservices.svg" style="width:100%;max-width:620px">
     </div>
     <div class="intro">
         <p class="gw-small">GeoDNS selects the deployment region during DNS resolution. Each region independently handles application traffic.</p>
@@ -237,7 +237,7 @@ Client subnet (ECS):    203.0.113.0/24</code></pre></div>
     </div>
     <div class="gw-card" id="geo-failover">
         <label class="geo-switch">Mumbai data center operational <input type="checkbox" checked></label>
-        <div class="geo-fig"><img src="../static/geodns-failover-up.svg" alt="Users from India go through health-aware GeoDNS to the healthy Mumbai primary; the Singapore backup is on standby"></div>
+        <div class="geo-fig"><img src="../static/geodns-failover-up.svg"></div>
         <div class="gw-stat"><p class="gw-k">New DNS resolution</p><p class="gw-v" data-o="ip">192.0.2.20</p><p class="gw-s" data-o="where">Traffic directed to Mumbai</p></div>
         <p class="gw-note">Toggle the Mumbai data center's health status to simulate DNS failover with a configured fallback policy.</p>
     </div>
@@ -283,11 +283,11 @@ Client subnet (ECS):    203.0.113.0/24</code></pre></div>
     </div>
     <div class="gw-card">
         <p class="gw-title">GeoDNS — Same domain, different IP addresses</p>
-        <img src="../static/geodns-vs-anycast-geodns.svg" alt="example.com resolves to 192.0.2.20 in India, 192.0.2.10 in the USA and 192.0.2.30 in Europe" style="display:block;width:100%;max-width:520px;margin:0 auto">
+        <img src="../static/geodns-vs-anycast-geodns.svg" style="display:block;width:100%;max-width:520px;margin:0 auto">
     </div>
     <div class="gw-card">
         <p class="gw-title">Anycast — Same IP address, multiple locations</p>
-        <img src="../static/geodns-vs-anycast-anycast.svg" alt="The single address 192.0.2.100 is announced from India, the USA and Europe" style="display:block;width:100%;max-width:520px;margin:0 auto">
+        <img src="../static/geodns-vs-anycast-anycast.svg" style="display:block;width:100%;max-width:520px;margin:0 auto">
     </div>
     <div class="intro">
         <div class="data-table-wrap"><table class="data-table">

@@ -426,7 +426,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <span class="code-keyword">int</span> right = arr.length - <span class="code-number">1</span>;</code></pre>
         </div>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-01.svg" style="aspect-ratio: auto 340 / 145; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-01.svg" style="aspect-ratio: auto 340 / 145; color: var(--color-text-prose); width: 100%;"></div>
     <div class="intro">
         <p>Here, <code>left</code> points to the first element and <code>right</code> points to the last element.</p>
         <p class="minor-heading"><strong>1.2 Why use two pointers?</strong></p>
@@ -487,7 +487,7 @@ document.addEventListener("DOMContentLoaded", function () {
     <div class="intro">
         <p>Two Pointer is not a single algorithm with one fixed implementation. It is a family of traversal patterns.</p>
     </div>
-    <div class="dil"><div data-d-component="card" data-d-direction="col" data-d-has-border data-d-variant="default" style="border: 1px solid var(--color-border); border-radius: var(--dil-radius-xl); padding-block: calc(var(--spacing, 0.25rem) * 4); padding-inline: calc(var(--spacing, 0.25rem) * 4); background-color: var(--color-surface-elevated); gap: calc(var(--spacing, 0.25rem) * 4);"><p data-d-component="text"><span data-d-component="text" data-d-default-strong data-d-inline><strong>1. Opposite-direction pointers</strong></span></p><img alt="" data-d-component="svg" src="../static/twopointer-02.svg" style="aspect-ratio: auto 340 / 96; color: var(--color-text-prose); width: 100%;"><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Start at opposite ends and move toward the center. Used for pair sum, palindrome and reversing.</span><div data-d-component="divider" style="--divider-color: var(--color-border); --divider-size: 1px;"></div><p data-d-component="text"><span data-d-component="text" data-d-default-strong data-d-inline><strong>2. Same-direction pointers (read/write)</strong></span></p><img alt="" data-d-component="svg" src="../static/twopointer-03.svg" style="aspect-ratio: auto 340 / 96; color: var(--color-text-prose); width: 100%;"><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">One pointer reads elements while another maintains the output position.</span><div data-d-component="divider" style="--divider-color: var(--color-border); --divider-size: 1px;"></div><p data-d-component="text"><span data-d-component="text" data-d-default-strong data-d-inline><strong>3. Fast and slow pointers</strong></span></p><img alt="" data-d-component="svg" src="../static/twopointer-04.svg" style="aspect-ratio: auto 340 / 98; color: var(--color-text-prose); width: 100%;"><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Pointers move at different speeds. Used for cycle detection and finding the middle of a linked list.</span><div data-d-component="divider" style="--divider-color: var(--color-border); --divider-size: 1px;"></div><p data-d-component="text"><span data-d-component="text" data-d-default-strong data-d-inline><strong>4. Two independent sequences</strong></span></p><img alt="" data-d-component="svg" src="../static/twopointer-05.svg" style="aspect-ratio: auto 340 / 112; color: var(--color-text-prose); width: 100%;"><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Each pointer traverses a separate collection. Used for merging, intersection and subsequence checking.</span><div data-d-component="divider" style="--divider-color: var(--color-border); --divider-size: 1px;"></div><p data-d-component="text"><span data-d-component="text" data-d-default-strong data-d-inline><strong>5. Sliding window</strong></span></p><img alt="" data-d-component="svg" src="../static/twopointer-06.svg" style="aspect-ratio: auto 340 / 105; color: var(--color-text-prose); width: 100%;"><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Two pointers maintain the boundaries of a contiguous range.</span><div data-d-component="divider" style="--divider-color: var(--color-border); --divider-size: 1px;"></div><p data-d-component="text"><span data-d-component="text" data-d-default-strong data-d-inline><strong>6. Fixed-distance pointers</strong></span></p><img alt="" data-d-component="svg" src="../static/twopointer-07.svg" style="aspect-ratio: auto 340 / 94; color: var(--color-text-prose); width: 100%;"><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Maintain a constant distance between pointers. Used for finding the nth node from the end.</span></div></div>
+    <div class="dil"><div data-d-component="card" data-d-direction="col" data-d-has-border data-d-variant="default" style="border: 1px solid var(--color-border); border-radius: var(--dil-radius-xl); padding-block: calc(var(--spacing, 0.25rem) * 4); padding-inline: calc(var(--spacing, 0.25rem) * 4); background-color: var(--color-surface-elevated); gap: calc(var(--spacing, 0.25rem) * 4);"><p data-d-component="text"><span data-d-component="text" data-d-default-strong data-d-inline><strong>1. Opposite-direction pointers</strong></span></p><img data-d-component="svg" src="../static/twopointer-02.svg" style="aspect-ratio: auto 340 / 96; color: var(--color-text-prose); width: 100%;"><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Start at opposite ends and move toward the center. Used for pair sum, palindrome and reversing.</span><div data-d-component="divider" style="--divider-color: var(--color-border); --divider-size: 1px;"></div><p data-d-component="text"><span data-d-component="text" data-d-default-strong data-d-inline><strong>2. Same-direction pointers (read/write)</strong></span></p><img data-d-component="svg" src="../static/twopointer-03.svg" style="aspect-ratio: auto 340 / 96; color: var(--color-text-prose); width: 100%;"><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">One pointer reads elements while another maintains the output position.</span><div data-d-component="divider" style="--divider-color: var(--color-border); --divider-size: 1px;"></div><p data-d-component="text"><span data-d-component="text" data-d-default-strong data-d-inline><strong>3. Fast and slow pointers</strong></span></p><img data-d-component="svg" src="../static/twopointer-04.svg" style="aspect-ratio: auto 340 / 98; color: var(--color-text-prose); width: 100%;"><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Pointers move at different speeds. Used for cycle detection and finding the middle of a linked list.</span><div data-d-component="divider" style="--divider-color: var(--color-border); --divider-size: 1px;"></div><p data-d-component="text"><span data-d-component="text" data-d-default-strong data-d-inline><strong>4. Two independent sequences</strong></span></p><img data-d-component="svg" src="../static/twopointer-05.svg" style="aspect-ratio: auto 340 / 112; color: var(--color-text-prose); width: 100%;"><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Each pointer traverses a separate collection. Used for merging, intersection and subsequence checking.</span><div data-d-component="divider" style="--divider-color: var(--color-border); --divider-size: 1px;"></div><p data-d-component="text"><span data-d-component="text" data-d-default-strong data-d-inline><strong>5. Sliding window</strong></span></p><img data-d-component="svg" src="../static/twopointer-06.svg" style="aspect-ratio: auto 340 / 105; color: var(--color-text-prose); width: 100%;"><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Two pointers maintain the boundaries of a contiguous range.</span><div data-d-component="divider" style="--divider-color: var(--color-border); --divider-size: 1px;"></div><p data-d-component="text"><span data-d-component="text" data-d-default-strong data-d-inline><strong>6. Fixed-distance pointers</strong></span></p><img data-d-component="svg" src="../static/twopointer-07.svg" style="aspect-ratio: auto 340 / 94; color: var(--color-text-prose); width: 100%;"><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Maintain a constant distance between pointers. Used for finding the nth node from the end.</span></div></div>
     <div class="intro">
         <div class="data-table-wrap"><table class="data-table">
             <thead><tr><th>Pattern</th><th>Pointer movement</th><th>Typical complexity</th></tr></thead>
@@ -620,7 +620,7 @@ Explanation: 4 + 8 = 12</code></pre>
         <p class="minor-heading"><strong>4.2 Reverse an array</strong></p>
         <p><strong>Problem:</strong> Reverse an array in-place without allocating another array.</p>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-08.svg" style="aspect-ratio: auto 340 / 240; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-08.svg" style="aspect-ratio: auto 340 / 240; color: var(--color-text-prose); width: 100%;"></div>
     <div class="section code-section">
         <div class="code-wrapper">
 <pre><code><span class="code-keyword">public</span> <span class="code-keyword">static</span> <span class="code-keyword">void</span> reverse(<span class="code-keyword">int</span>[] arr) {
@@ -651,7 +651,7 @@ Explanation: 4 + 8 = 12</code></pre>
 Output: true</code></pre>
         </div>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-09.svg" style="aspect-ratio: auto 340 / 115; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-09.svg" style="aspect-ratio: auto 340 / 115; color: var(--color-text-prose); width: 100%;"></div>
     <div class="section code-section">
         <div class="code-wrapper">
 <pre><code><span class="code-keyword">public</span> <span class="code-keyword">static</span> <span class="code-keyword">boolean</span> isPalindrome(<span class="code-class">String</span> str) {
@@ -734,7 +734,7 @@ Output: true</code></pre>
 Output: 9</code></pre>
         </div>
     </div>
-    <div class="dil"><div data-d-component="card" data-d-direction="col" data-d-has-border data-d-variant="default" style="border: 1px solid var(--color-border); border-radius: var(--dil-radius-xl); padding-block: calc(var(--spacing, 0.25rem) * 4); padding-inline: calc(var(--spacing, 0.25rem) * 4); background-color: var(--color-surface-elevated); gap: calc(var(--spacing, 0.25rem) * 2);"><img alt="" data-d-component="svg" src="../static/twopointer-10.svg" style="aspect-ratio: auto 340 / 230; color: var(--color-text-prose); width: 100%;"><div data-d-component="row" data-d-direction="row" data-d-justify="center" style="gap: calc(var(--spacing, 0.25rem) * 4);"><div data-d-align="center" data-d-component="row" data-d-direction="row" style="gap: calc(var(--spacing, 0.25rem) * 1);"><div data-d-auto-spacing data-d-component="box" data-d-direction="col" data-d-has-width data-d-has-height style="border-radius: var(--dil-radius-sm); background-color: rgb(100, 116, 139); flex-shrink: 0; height: 12px; width: 12px;"></div><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Elevation</span></div><div data-d-align="center" data-d-component="row" data-d-direction="row" style="gap: calc(var(--spacing, 0.25rem) * 1);"><div data-d-auto-spacing data-d-component="box" data-d-direction="col" data-d-has-width data-d-has-height style="border-radius: var(--dil-radius-sm); background-color: rgb(56, 189, 248); flex-shrink: 0; height: 12px; width: 12px;"></div><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Trapped water</span></div></div><div data-d-component="title" data-d-size="lg" data-d-weight="semibold" data-d-text-align="center"><strong>2 + 4 + 1 + 2 = 9 units</strong></div></div></div>
+    <div class="dil"><div data-d-component="card" data-d-direction="col" data-d-has-border data-d-variant="default" style="border: 1px solid var(--color-border); border-radius: var(--dil-radius-xl); padding-block: calc(var(--spacing, 0.25rem) * 4); padding-inline: calc(var(--spacing, 0.25rem) * 4); background-color: var(--color-surface-elevated); gap: calc(var(--spacing, 0.25rem) * 2);"><img data-d-component="svg" src="../static/twopointer-10.svg" style="aspect-ratio: auto 340 / 230; color: var(--color-text-prose); width: 100%;"><div data-d-component="row" data-d-direction="row" data-d-justify="center" style="gap: calc(var(--spacing, 0.25rem) * 4);"><div data-d-align="center" data-d-component="row" data-d-direction="row" style="gap: calc(var(--spacing, 0.25rem) * 1);"><div data-d-auto-spacing data-d-component="box" data-d-direction="col" data-d-has-width data-d-has-height style="border-radius: var(--dil-radius-sm); background-color: rgb(100, 116, 139); flex-shrink: 0; height: 12px; width: 12px;"></div><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Elevation</span></div><div data-d-align="center" data-d-component="row" data-d-direction="row" style="gap: calc(var(--spacing, 0.25rem) * 1);"><div data-d-auto-spacing data-d-component="box" data-d-direction="col" data-d-has-width data-d-has-height style="border-radius: var(--dil-radius-sm); background-color: rgb(56, 189, 248); flex-shrink: 0; height: 12px; width: 12px;"></div><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Trapped water</span></div></div><div data-d-component="title" data-d-size="lg" data-d-weight="semibold" data-d-text-align="center"><strong>2 + 4 + 1 + 2 = 9 units</strong></div></div></div>
     <div class="intro">
         <p class="minor-heading"><strong>Mathematical formulation</strong></p>
         <p>Water trapped at index <span data-tex="i">i</span> is:</p>
@@ -795,7 +795,7 @@ Output: [4, 9, 9, 49, 121]</code></pre>
     <div class="intro">
         <p>Squaring negative numbers can destroy the original sorted ordering. However, the largest absolute value in any sorted interval must occur at one of its endpoints.</p>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-11.svg" style="aspect-ratio: auto 340 / 168; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-11.svg" style="aspect-ratio: auto 340 / 168; color: var(--color-text-prose); width: 100%;"></div>
     <div class="section code-section">
         <div class="code-wrapper">
 <pre><code><span class="code-keyword">public</span> <span class="code-keyword">static</span> <span class="code-keyword">long</span>[] sortedSquares(<span class="code-keyword">int</span>[] arr) {
@@ -876,7 +876,7 @@ Target: 7
 Output: 6</code></pre>
         </div>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-12.svg" style="aspect-ratio: auto 340 / 136; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-12.svg" style="aspect-ratio: auto 340 / 136; color: var(--color-text-prose); width: 100%;"></div>
     <div class="section code-section">
         <div class="code-wrapper">
 <pre><code><span class="code-keyword">public</span> <span class="code-keyword">static</span> <span class="code-keyword">long</span> countPairsLessThan(<span class="code-keyword">int</span>[] arr, <span class="code-keyword">int</span> target) {
@@ -919,7 +919,7 @@ Output:
         <div data-tex="a_i+a_L+a_R=0" data-display="1">a_i+a_L+a_R=0</div>
         <div data-tex="a_L+a_R=-a_i" data-display="1">a_L+a_R=-a_i</div>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-13.svg" style="aspect-ratio: auto 340 / 120; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-13.svg" style="aspect-ratio: auto 340 / 120; color: var(--color-text-prose); width: 100%;"></div>
     <div class="section code-section">
         <div class="code-wrapper">
 <pre><code><span class="code-keyword">public</span> <span class="code-keyword">static</span> <span class="code-class">List</span>&lt;<span class="code-class">List</span>&lt;<span class="code-class">Integer</span>&gt;&gt; threeSum(<span class="code-keyword">int</span>[] arr) {
@@ -964,7 +964,7 @@ Output:
         <p><strong>Problem:</strong> Find all unique groups of <code>k</code> elements whose sum equals a target.</p>
         <p>The general approach recursively fixes elements until the problem becomes Two Sum.</p>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-14.svg" style="aspect-ratio: auto 340 / 210; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-14.svg" style="aspect-ratio: auto 340 / 210; color: var(--color-text-prose); width: 100%;"></div>
     <div class="section code-section">
         <div class="code-wrapper">
 <pre><code><span class="code-keyword">public</span> <span class="code-keyword">static</span> <span class="code-class">List</span>&lt;<span class="code-class">List</span>&lt;<span class="code-class">Integer</span>&gt;&gt; kSum(<span class="code-keyword">int</span>[] arr, <span class="code-keyword">int</span> k, <span class="code-keyword">long</span> target) {
@@ -1183,7 +1183,7 @@ Output: [1, 3, 12, 0, 0]</code></pre>
 }</code></pre>
         </div>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-15.svg" style="aspect-ratio: auto 340 / 185; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-15.svg" style="aspect-ratio: auto 340 / 185; color: var(--color-text-prose); width: 100%;"></div>
     <div class="intro">
         <p><strong>Invariant:</strong> The prefix before <code>write</code> contains all nonzero elements encountered so far in their original order.</p>
         <p>Time: O(n). Space: O(1). Stable: Yes.</p>
@@ -1243,7 +1243,7 @@ Possible output: [2, 1, 3, 9, 5, 7]</code></pre>
     <div class="intro">
         <p>The returned index is the boundary between the two partitions.</p>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-16.svg" style="aspect-ratio: auto 340 / 120; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-16.svg" style="aspect-ratio: auto 340 / 120; color: var(--color-text-prose); width: 100%;"></div>
     <div class="intro">
         <p><strong>Loop invariant:</strong></p>
         <div data-tex="a[0,\ write)&lt;pivot" data-display="1">a[0,\ write)&lt;pivot</div>
@@ -1389,7 +1389,7 @@ Output: ['a','2','b','2','c','3']</code></pre>
         <p class="minor-heading"><strong>6.3 Find the starting node of a cycle</strong></p>
         <p>Detecting a cycle is only the first phase. Floyd's algorithm can also locate the cycle entry.</p>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-17.svg" style="aspect-ratio: auto 340 / 232; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-17.svg" style="aspect-ratio: auto 340 / 232; color: var(--color-text-prose); width: 100%;"></div>
     <div class="intro">
         <p class="minor-heading"><strong>Implementation</strong></p>
     </div>
@@ -1458,7 +1458,7 @@ Output: ['a','2','b','2','c','3']</code></pre>
         <p>Cycle detection is not limited to linked lists. It can be applied to any deterministic sequence of states.</p>
         <p>A happy number eventually becomes <code>1</code> when repeatedly replaced by the sum of the squares of its digits.</p>
     </div>
-    <div class="dil"><div data-d-component="box" data-d-direction="col" data-d-has-border style="border: 1px solid var(--color-border); border-radius: var(--dil-radius-lg); padding-block: calc(var(--spacing, 0.25rem) * 3); padding-inline: calc(var(--spacing, 0.25rem) * 3); gap: calc(var(--spacing, 0.25rem) * 3);"><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Happy number: 19</span><img alt="" data-d-component="svg" src="../static/twopointer-18.svg" style="aspect-ratio: auto 340 / 50; color: var(--color-text-prose); width: 100%;"><div data-d-component="divider" style="--divider-color: var(--color-border); --divider-size: 1px;"></div><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Unhappy number: 4</span><img alt="" data-d-component="svg" src="../static/twopointer-19.svg" style="aspect-ratio: auto 340 / 140; color: var(--color-text-prose); width: 100%;"></div></div>
+    <div class="dil"><div data-d-component="box" data-d-direction="col" data-d-has-border style="border: 1px solid var(--color-border); border-radius: var(--dil-radius-lg); padding-block: calc(var(--spacing, 0.25rem) * 3); padding-inline: calc(var(--spacing, 0.25rem) * 3); gap: calc(var(--spacing, 0.25rem) * 3);"><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Happy number: 19</span><img data-d-component="svg" src="../static/twopointer-18.svg" style="aspect-ratio: auto 340 / 50; color: var(--color-text-prose); width: 100%;"><div data-d-component="divider" style="--divider-color: var(--color-border); --divider-size: 1px;"></div><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Unhappy number: 4</span><img data-d-component="svg" src="../static/twopointer-19.svg" style="aspect-ratio: auto 340 / 140; color: var(--color-text-prose); width: 100%;"></div></div>
     <div class="section code-section">
         <div class="code-wrapper">
 <pre><code><span class="code-keyword">private</span> <span class="code-keyword">static</span> <span class="code-keyword">int</span> nextNumber(<span class="code-keyword">int</span> n) {
@@ -1503,7 +1503,7 @@ Output: 2</code></pre>
         <p>Interpret each array value as the index of the next node.</p>
         <div data-tex="f(i)=a_i" data-display="1">f(i)=a_i</div>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-20.svg" style="aspect-ratio: auto 340 / 142; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-20.svg" style="aspect-ratio: auto 340 / 142; color: var(--color-text-prose); width: 100%;"></div>
     <div class="section code-section">
         <div class="code-wrapper">
 <pre><code><span class="code-keyword">public</span> <span class="code-keyword">static</span> <span class="code-keyword">int</span> findDuplicate(<span class="code-keyword">int</span>[] arr) {
@@ -1536,7 +1536,7 @@ Output: 2</code></pre>
         <p class="minor-heading"><strong>7.1 Find the nth node from the end</strong></p>
         <p><strong>Problem:</strong> Find the nth node from the end of a singly linked list in one traversal.</p>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-21.svg" style="aspect-ratio: auto 340 / 184; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-21.svg" style="aspect-ratio: auto 340 / 184; color: var(--color-text-prose); width: 100%;"></div>
     <div class="section code-section">
         <div class="code-wrapper">
 <pre><code><span class="code-keyword">public</span> <span class="code-keyword">static</span> <span class="code-class">ListNode</span> nthFromEnd(<span class="code-class">ListNode</span> head, <span class="code-keyword">int</span> n) {
@@ -1764,7 +1764,7 @@ t = "abcde"
 Output: true</code></pre>
         </div>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-22.svg" style="aspect-ratio: auto 340 / 140; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-22.svg" style="aspect-ratio: auto 340 / 140; color: var(--color-text-prose); width: 100%;"></div>
     <div class="section code-section">
         <div class="code-wrapper">
 <pre><code><span class="code-keyword">public</span> <span class="code-keyword">static</span> <span class="code-keyword">boolean</span> isSubsequence(<span class="code-class">String</span> s, <span class="code-class">String</span> t) {
@@ -1786,7 +1786,7 @@ Output: true</code></pre>
         <p class="minor-heading"><strong>8.6 Intersection of two linked lists</strong></p>
         <p><strong>Problem:</strong> Find the node at which two acyclic singly linked lists intersect by reference.</p>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-23.svg" style="aspect-ratio: auto 340 / 145; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-23.svg" style="aspect-ratio: auto 340 / 145; color: var(--color-text-prose); width: 100%;"></div>
     <div class="section code-section">
         <div class="code-wrapper">
 <pre><code><span class="code-keyword">public</span> <span class="code-keyword">static</span> <span class="code-class">ListNode</span> getIntersectionNode(<span class="code-class">ListNode</span> headA, <span class="code-class">ListNode</span> headB) {
@@ -1843,7 +1843,7 @@ Output: true</code></pre>
         <p>Unlike ordinary Two Pointer algorithms, a sliding window generally maintains information about all elements between the two pointers.</p>
         <p class="minor-heading"><strong>9.1 Types of sliding windows</strong></p>
     </div>
-    <div class="dil"><div data-d-component="card" data-d-direction="col" data-d-has-border data-d-variant="default" style="border: 1px solid var(--color-border); border-radius: var(--dil-radius-xl); padding-block: calc(var(--spacing, 0.25rem) * 4); padding-inline: calc(var(--spacing, 0.25rem) * 4); background-color: var(--color-surface-elevated); gap: calc(var(--spacing, 0.25rem) * 3);"><p data-d-component="text"><span data-d-component="text" data-d-default-strong data-d-inline><strong>Fixed-size window</strong></span></p><img alt="" data-d-component="svg" src="../static/twopointer-24.svg" style="aspect-ratio: auto 340 / 155; color: var(--color-text-prose); width: 100%;"><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Both boundaries move together. Window size remains constant.</span><div data-d-component="divider" style="--divider-color: var(--color-border); --divider-size: 1px;"></div><p data-d-component="text"><span data-d-component="text" data-d-default-strong data-d-inline><strong>Variable-size window</strong></span></p><img alt="" data-d-component="svg" src="../static/twopointer-25.svg" style="aspect-ratio: auto 340 / 155; color: var(--color-text-prose); width: 100%;"><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Expand the right boundary and shrink the left boundary according to a condition.</span></div></div>
+    <div class="dil"><div data-d-component="card" data-d-direction="col" data-d-has-border data-d-variant="default" style="border: 1px solid var(--color-border); border-radius: var(--dil-radius-xl); padding-block: calc(var(--spacing, 0.25rem) * 4); padding-inline: calc(var(--spacing, 0.25rem) * 4); background-color: var(--color-surface-elevated); gap: calc(var(--spacing, 0.25rem) * 3);"><p data-d-component="text"><span data-d-component="text" data-d-default-strong data-d-inline><strong>Fixed-size window</strong></span></p><img data-d-component="svg" src="../static/twopointer-24.svg" style="aspect-ratio: auto 340 / 155; color: var(--color-text-prose); width: 100%;"><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Both boundaries move together. Window size remains constant.</span><div data-d-component="divider" style="--divider-color: var(--color-border); --divider-size: 1px;"></div><p data-d-component="text"><span data-d-component="text" data-d-default-strong data-d-inline><strong>Variable-size window</strong></span></p><img data-d-component="svg" src="../static/twopointer-25.svg" style="aspect-ratio: auto 340 / 155; color: var(--color-text-prose); width: 100%;"><span data-d-component="caption" data-d-size="lg" data-d-weight="normal">Expand the right boundary and shrink the left boundary according to a condition.</span></div></div>
     <div class="intro">
         <p class="minor-heading"><strong>9.2 Maximum sum subarray of size K</strong></p>
         <p><strong>Problem:</strong> Find the maximum sum of any contiguous subarray containing exactly <code>k</code> elements.</p>
@@ -2048,7 +2048,7 @@ Output: 7</code></pre>
         <div data-tex="\boxed{Exactly(K)=AtMost(K)-AtMost(K-1)}" data-display="1">\boxed{Exactly(K)=AtMost(K)-AtMost(K-1)}</div>
         <p class="minor-heading"><strong>Why does this work?</strong></p>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-26.svg" style="aspect-ratio: auto 340 / 134; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-26.svg" style="aspect-ratio: auto 340 / 134; color: var(--color-text-prose); width: 100%;"></div>
     <div class="section code-section">
         <div class="code-wrapper">
 <pre><code><span class="code-keyword">public</span> <span class="code-keyword">static</span> <span class="code-keyword">long</span> exactlyKDistinct(<span class="code-keyword">int</span>[] arr, <span class="code-keyword">int</span> k) {
@@ -2079,7 +2079,7 @@ Output: 7</code></pre>
         <p class="minor-heading"><strong>Why add right - left + 1?</strong></p>
         <p>Suppose the current valid window is:</p>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-27.svg" style="aspect-ratio: auto 340 / 165; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-27.svg" style="aspect-ratio: auto 340 / 165; color: var(--color-text-prose); width: 100%;"></div>
     <div class="intro">
         <p>Every suffix of the valid window also contains at most <code>k</code> distinct values.</p>
         <p>The number of such suffixes is:</p>
@@ -2243,7 +2243,7 @@ Output: [3, 3, 5, 5, 6, 7]</code></pre>
 }</code></pre>
         </div>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-28.svg" style="aspect-ratio: auto 340 / 180; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-28.svg" style="aspect-ratio: auto 340 / 180; color: var(--color-text-prose); width: 100%;"></div>
     <div class="intro">
         <p class="minor-heading"><strong>Amortized complexity proof</strong></p>
         <p>Every index is inserted into the deque exactly once and removed at most once.</p>
@@ -2267,7 +2267,7 @@ Output: [0, 0, 1, 1, 2, 2]</code></pre>
     <div class="intro">
         <p>This algorithm uses three pointers: <code>low</code>, <code>mid</code> and <code>high</code>.</p>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-29.svg" style="aspect-ratio: auto 340 / 115; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-29.svg" style="aspect-ratio: auto 340 / 115; color: var(--color-text-prose); width: 100%;"></div>
     <div class="section code-section">
         <div class="code-wrapper">
 <pre><code><span class="code-keyword">public</span> <span class="code-keyword">static</span> <span class="code-keyword">void</span> sortColors(<span class="code-keyword">int</span>[] arr) {
@@ -2339,7 +2339,7 @@ Output: [0, 0, 1, 1, 2, 2]</code></pre>
 }</code></pre>
         </div>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-30.svg" style="aspect-ratio: auto 340 / 124; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-30.svg" style="aspect-ratio: auto 340 / 124; color: var(--color-text-prose); width: 100%;"></div>
     <div class="intro">
         <p>The left pointer stops at an element greater than or equal to the pivot. The right pointer stops at an element smaller than or equal to the pivot.</p>
         <p>Swapping these elements restores the partition invariant.</p>
@@ -2365,7 +2365,7 @@ Output:
 [[1,2], [5,5], [8,10], [15,23]]</code></pre>
         </div>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-31.svg" style="aspect-ratio: auto 340 / 158; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-31.svg" style="aspect-ratio: auto 340 / 158; color: var(--color-text-prose); width: 100%;"></div>
     <div class="section code-section">
         <div class="code-wrapper">
 <pre><code><span class="code-keyword">public</span> <span class="code-keyword">static</span> <span class="code-keyword">int</span>[][] intervalIntersection(<span class="code-keyword">int</span>[][] a, <span class="code-keyword">int</span>[][] b) {
@@ -2621,7 +2621,7 @@ Target: 5</code></pre>
     </div>
 
     <div class="subheading">14. How to identify the correct pattern</div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-32.svg" style="aspect-ratio: auto 340 / 540; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-32.svg" style="aspect-ratio: auto 340 / 540; color: var(--color-text-prose); width: 100%;"></div>
     <div class="intro">
         <p>These are recognition heuristics rather than strict rules. Some problems can be solved using multiple pointer patterns or a combination of techniques.</p>
     </div>
@@ -2651,7 +2651,7 @@ Target: 5</code></pre>
         <p class="minor-heading"><strong>15.1 Database sort-merge join example</strong></p>
         <p>Suppose two database tables are sorted by their join keys.</p>
     </div>
-    <div class="dil"><img alt="" data-d-component="svg" src="../static/twopointer-33.svg" style="aspect-ratio: auto 340 / 230; color: var(--color-text-prose); width: 100%;"></div>
+    <div class="dil"><img data-d-component="svg" src="../static/twopointer-33.svg" style="aspect-ratio: auto 340 / 230; color: var(--color-text-prose); width: 100%;"></div>
     <div class="section code-section">
         <div class="code-wrapper">
 <pre><code>SELECT

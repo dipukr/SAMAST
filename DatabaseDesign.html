@@ -38,7 +38,7 @@
         <p>Instead of storing everything in one large table, database design determines how these entities should be represented, how they relate to each other and how data integrity should be enforced.</p>
         <p>For example:</p>
         <div class="svg-diagram">
-            <img src="static/database-design-entities.svg" alt="Customer places Order; Order contains Order Item, which references Product; Order has Payment; Product has Inventory" style="width:100%;max-width:720px">
+            <img src="static/database-design-entities.svg" style="width:100%;max-width:720px">
         </div>
         <p>Important design questions include:</p>
         <ol>
@@ -57,7 +57,7 @@
     <div class="intro">
         <p>Database design is a broad discipline containing several interrelated concepts. These can be organized into major categories.</p>
         <div class="svg-diagram">
-            <img src="static/database-design-concept-map.svg" alt="Concept map: database design splits into requirements and workload, data modeling, logical schema design, physical and performance design, transactions and integrity, scalability and distribution, and security and lifecycle, each with its two main concepts" style="width:100%;max-width:910px">
+            <img src="static/database-design-concept-map.svg" style="width:100%;max-width:910px">
         </div>
         <p>Conceptual overview: these categories overlap.
 		<br>For example, choosing a primary key affects logical modeling, indexing and distributed scalability.</p>
@@ -87,7 +87,7 @@
     <div class="intro">
         <p>Database design is commonly divided into three major levels.</p>
         <div class="svg-diagram">
-            <img src="static/database-design-levels.svg" alt="Three levels of database design: conceptual design (what data exists and how business entities relate) leads to logical design (how entities become tables, keys, relationships, and constraints), which leads to physical design (how data is indexed, partitioned, and physically accessed)" style="width:100%;max-width:820px">
+            <img src="static/database-design-levels.svg" style="width:100%;max-width:820px">
         </div>
         <div class="data-table-wrap"><table class="data-table">
             <thead>
@@ -148,7 +148,7 @@
         <p>In relational databases, many-to-many relationships are normally implemented using a <strong>junction table</strong>.</p>
         <p>For example:</p>
         <div class="svg-diagram">
-            <img src="static/database-design-er-diagram.svg" alt="ER diagram: a customer places zero or more customer orders; a customer order contains one or more order items; a product is referenced by zero or more order items; ORDER_ITEM has a composite key of order_id and product_id" style="width:100%;max-width:720px">
+            <img src="static/database-design-er-diagram.svg" style="width:100%;max-width:720px">
         </div>
         <p>Here, <code>ORDER_ITEM</code> is the junction table between orders and products. It also stores properties of the relationship, such as quantity and price.</p>
         <p class="minor-heading"><strong>5.3 Relational Database Concepts</strong></p>
@@ -538,7 +538,7 @@ ON orders(customer_id, created_at DESC);</code></pre></div>
             </tbody>
         </table></div>
         <div class="svg-diagram">
-            <img src="static/database-design-sharding.svg" alt="The application sends requests to a shard router, which routes them to Shard A or Shard B; each shard replicates to its own replica and holds one customers partition" style="width:100%;max-width:720px">
+            <img src="static/database-design-sharding.svg" style="width:100%;max-width:720px">
         </div>
         <p>The diagram shows a conceptual combination of sharding and replication. A real deployment may use different replication and routing topologies.</p>
         <p class="minor-heading"><strong>11.3 Distributed Database Concepts</strong></p>

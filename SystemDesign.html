@@ -80,19 +80,19 @@ document.addEventListener("DOMContentLoaded", function () {
 
     <div class="subheading">Levels of System Design: HLD vs LLD</div>
     <div class="svg-diagram">
-        <img src="static/systemdesign-levels.svg" alt="System Design, High-Level Design and Low-Level Design levels" style="width:100%;max-width:560px">
+        <img src="static/systemdesign-levels.svg" style="width:100%;max-width:560px">
     </div>
     <div class="benefit-grid benefit-grid-2x2 benefit-grid-spaced">
         <div class="benefit-card">
             <div class="benefit-title">High-Level Design</div>
             <p>What components exist and how they interact</p>
-            <p><img src="static/systemdesign-hld.svg" alt="Client, API Gateway, Order Service and Database" style="display:block;width:100%;max-width:220px;margin:0 auto"></p>
+            <p><img src="static/systemdesign-hld.svg" style="display:block;width:100%;max-width:220px;margin:0 auto"></p>
             <p>Concerned with services, databases, networks, integration, infrastructure and scalability.</p>
         </div>
         <div class="benefit-card">
             <div class="benefit-title">Low-Level Design</div>
             <p>How individual components are implemented</p>
-            <p><img src="static/systemdesign-lld.svg" alt="OrderController, OrderService and OrderRepository with their methods" style="display:block;width:100%;max-width:220px;margin:0 auto"></p>
+            <p><img src="static/systemdesign-lld.svg" style="display:block;width:100%;max-width:220px;margin:0 auto"></p>
             <p>Concerned with classes, interfaces, methods, data structures, design patterns and algorithms.</p>
         </div>
     </div>
@@ -150,13 +150,13 @@ document.addEventListener("DOMContentLoaded", function () {
     <div class="benefit-grid benefit-grid-2x2 benefit-grid-spaced">
         <div class="benefit-card">
             <div class="benefit-title">Vertical Scaling (Scale UP)</div>
-            <p><img src="static/systemdesign-scale-up.svg" alt="One server replaced by a bigger server" style="display:block;width:100%;max-width:250px;margin:0 auto"></p>
+            <p><img src="static/systemdesign-scale-up.svg" style="display:block;width:100%;max-width:250px;margin:0 auto"></p>
             <p>Increase CPU, RAM, or storage capacity of an existing machine.</p>
             <p>Simpler to start, but limited by hardware capacity.</p>
         </div>
         <div class="benefit-card">
             <div class="benefit-title">Horizontal Scaling (Scale OUT)</div>
-            <p><img src="static/systemdesign-scale-out.svg" alt="One server replaced by several servers" style="display:block;width:100%;max-width:250px;margin:0 auto"></p>
+            <p><img src="static/systemdesign-scale-out.svg" style="display:block;width:100%;max-width:250px;margin:0 auto"></p>
             <p>Add more machines or instances to distribute workload.</p>
             <p>Supports substantial growth, but adds coordination and distributed-system complexity.</p>
         </div>
@@ -211,7 +211,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>Illustrative architecture showing request processing, persistence, caching and asynchronous work.</p>
     </div>
     <div class="svg-diagram">
-        <img src="static/systemdesign-reference-architecture.svg" alt="Reference architecture: clients, edge layer, API gateway, application services, cache, database, broker, workers and observability" style="width:100%;max-width:600px">
+        <img src="static/systemdesign-reference-architecture.svg" style="width:100%;max-width:600px">
     </div>
     <div class="intro">
         <p>Logical architecture only. Actual data flows, replicas, network boundaries and service topology depend on requirements.</p>
@@ -382,14 +382,14 @@ document.addEventListener("DOMContentLoaded", function () {
         <p class="minor-heading"><strong>Order placement workflow</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="static/systemdesign-order-flow.svg" alt="Order flow: client submits order, Order Service, Inventory Service, Payment Service, order confirmed, Notification Worker" style="width:100%;max-width:380px">
+        <img src="static/systemdesign-order-flow.svg" style="width:100%;max-width:380px">
     </div>
     <div class="intro">
         <p>Simplified success path; production designs also require compensation, reconciliation, retry handling and terminal failure states.</p>
         <p class="minor-heading"><strong>Order creation: illustrative sequence</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="static/systemdesign-order-sequence.svg" alt="Sequence of calls between Customer, Order, Inventory, Payment, Kafka and Notification services" style="width:100%;max-width:952px">
+        <img src="static/systemdesign-order-sequence.svg" style="width:100%;max-width:952px">
     </div>
     <div class="intro">
         <p>Illustrative success path, not a production transaction protocol. Failure handling, compensation, idempotency and reliable event publication must also be designed.</p>

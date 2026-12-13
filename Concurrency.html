@@ -32,7 +32,7 @@
 		<br>Instead, the CPU can switch between them, allowing each task to make progress.</p>
     </div>
     <div class="svg-diagram">
-        <img src="static/concurrency-interleaved.svg" alt="Concurrency: tasks A, B and C interleaved over time on a single CPU core" style="width:100%;max-width:720px">
+        <img src="static/concurrency-interleaved.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p>Only one task executes at a given instant, but all three make progress.</p>
@@ -51,7 +51,7 @@
         <p>Concurrency is a broad area containing several interrelated concepts: how work is executed, how correctness is preserved, how tasks coordinate, and how the system performs.</p>
     </div>
     <div class="svg-diagram">
-        <img src="static/concurrency-concept-map.svg" alt="Concept map: concurrency splits into execution, correctness, coordination and performance, each with its main concepts" style="width:100%;max-width:720px">
+        <img src="static/concurrency-concept-map.svg" style="width:100%;max-width:720px">
     </div>
 
 	<div class="subheading">Core concepts of concurrency</div>
@@ -101,7 +101,7 @@
         <p><strong>Parallelism</strong> means executing multiple tasks simultaneously, typically on different CPU cores.</p>
     </div>
     <div class="svg-diagram">
-        <img src="static/concurrency-parallel.svg" alt="Parallelism: tasks A, B and C running at the same time on three CPU cores" style="width:100%;max-width:720px">
+        <img src="static/concurrency-parallel.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p>Three tasks execute at the same time on three CPU cores.</p>
@@ -136,7 +136,7 @@
         <li><strong>Fairness</strong> - Each client gets its own thread, so one slow request cannot hold up everyone else.</li>
     </ul></div>
     <div class="svg-diagram">
-        <img src="static/concurrency-jvm-threads.svg" alt="A JVM process with three threads, each with its own stack, sharing one heap" style="width:100%;max-width:720px">
+        <img src="static/concurrency-jvm-threads.svg" style="width:100%;max-width:720px">
 	</div>
 
 	<div class="subheading">Concurrency vs Parallelism vs Multithreading</div>
@@ -150,7 +150,7 @@
         <p>For example, a single CPU core can execute three threads by rapidly switching between them.</p>
     </div>
     <div class="svg-diagram">
-        <img src="static/concurrency2-interleaved.svg" alt="Concurrency on a single CPU core: threads A, B and C take turns, so only one executes at any instant" style="width:100%;max-width:720px">
+        <img src="static/concurrency2-interleaved.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p>Only one thread executes at any instant, but all three make progress through interleaving.</p>
@@ -158,7 +158,7 @@
         <p>Parallelism means two or more tasks execute simultaneously, usually on different CPU cores.</p>
     </div>
     <div class="svg-diagram">
-        <img src="static/concurrency2-parallel.svg" alt="Parallelism on three CPU cores: threads A, B and C run at the same time, each on its own core" style="width:100%;max-width:720px">
+        <img src="static/concurrency2-parallel.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p>All three threads execute at the same time on separate cores.</p>
@@ -249,7 +249,7 @@
         <p>Deadlock occurs when threads cannot proceed because they are waiting for resources held by each other.</p>
     </div>
     <div class="svg-diagram">
-        <img src="static/concurrency2-deadlock.svg" alt="Deadlock: Thread A holds Lock 1 and waits for Lock 2, while Thread B holds Lock 2 and waits for Lock 1" style="width:100%;max-width:720px">
+        <img src="static/concurrency2-deadlock.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p>Four necessary conditions for classical resource deadlock (Coffman conditions):</p>
@@ -267,7 +267,7 @@
         <p>Creating a new OS thread for every task can be expensive. <a href="ThreadPool.html">Thread pools</a> reuse worker threads.</p>
     </div>
     <div class="svg-diagram">
-        <img src="static/concurrency2-thread-pool.svg" alt="Thread pool: incoming tasks enter a task queue, the pool hands them to worker threads 1, 2 and 3, and they become completed tasks" style="width:100%;max-width:720px">
+        <img src="static/concurrency2-thread-pool.svg" style="width:100%;max-width:720px">
     </div>
 
 	<div class="subheading">Synchronization mechanisms</div>
@@ -472,7 +472,7 @@
         <p>Consider an order processing system:</p>
     </div>
     <div class="svg-diagram">
-        <img src="static/concurrency-spring-order.svg" alt="Requests A, B and C processed concurrently by a Spring Boot application whose inventory, payment and order services share one database" style="width:100%;max-width:720px">
+        <img src="static/concurrency-spring-order.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p>Concurrency considerations include:</p>

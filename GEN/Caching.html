@@ -105,7 +105,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>With caching:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/caching-with-redis.svg" alt="Client calls the Spring Boot application, which first checks Redis and queries the database only on a miss" style="width:100%;max-width:520px">
+        <img src="../static/caching-with-redis.svg" style="width:100%;max-width:520px">
     </div>
     <div class="intro">
         <p>The application checks Redis first. It queries the database only when necessary.</p>
@@ -1312,7 +1312,7 @@ CONFIG SET maxmemory-policy allkeys-lfu</code></pre></div>
         <p>A practical design for a read-heavy e-commerce backend is:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/caching-multilevel.svg" alt="API request reaches the Spring Boot service, which checks the L1 Caffeine cache, then the L2 Redis cache on a miss, then the primary database; loaded data fills both caches" style="width:100%;max-width:520px">
+        <img src="../static/caching-multilevel.svg" style="width:100%;max-width:520px">
     </div>
     <div class="intro">
         <p>Conceptual multi-level architecture. Cache fills travel back up from the database; read responses use the earliest available hit.</p>

@@ -517,7 +517,7 @@ Second request: product 101, quantity 10</code></pre></div>
         <p>Suppose requests A and B have the same caller, operation and key.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/idempotency-sequence.svg" alt="Two requests with the same key: A inserts the key and owns it; B&#x27;s insert waits for A to finish; A inserts the order, stores the response and commits; B&#x27;s insert then inserts zero rows, so B selects the stored result and gets the original response" style="width:100%;max-width:600px">
+        <img src="../static/idempotency-sequence.svg" style="width:100%;max-width:600px">
     </div>
     <div class="intro">
         <p>The primary key prevents both requests from owning the same key.</p>

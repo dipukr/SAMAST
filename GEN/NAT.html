@@ -64,7 +64,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>The public-looking addresses in this tutorial, including 203.0.113.x and 198.51.100.x, are reserved documentation addresses used for illustration, not reachable Internet servers.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/nat-overview.svg" alt="Laptop, phone and desktop with private IPs connect through a NAT router with public IP 203.0.113.10 to Internet servers; many private IPs share one external IP" style="width:100%;max-width:520px">
+        <img src="../static/nat-overview.svg" style="width:100%;max-width:520px">
     </div>
     <div class="intro">
         <p class="minor-heading"><strong>Why do we need NAT?</strong></p>
@@ -218,7 +218,7 @@ AFTER REVERSE TRANSLATION
         <p class="minor-heading"><strong>Complete packet flow</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/nat-packet-flow.svg" alt="Sequence: the laptop sends 192.168.1.10:53000 to the NAT router, which applies SNAT and saves the mapping, forwards as 203.0.113.10:61001 to the server; the reply to :61001 is reverse-translated by lookup and delivered to 192.168.1.10:53000" style="width:100%;max-width:520px">
+        <img src="../static/nat-packet-flow.svg" style="width:100%;max-width:520px">
     </div>
     <div class="intro">
         <p>Notice that the router is not creating a separate application-level HTTP request. It is forwarding and modifying network packets.</p>
@@ -269,7 +269,7 @@ AFTER REVERSE TRANSLATION
         <p>A dynamic NAT mapping has a lifecycle:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/nat-mapping-lifecycle.svg" alt="NAT mapping lifecycle: new flow (first packet), active (translate traffic), expired (release mapping)" style="width:100%;max-width:520px">
+        <img src="../static/nat-mapping-lifecycle.svg" style="width:100%;max-width:520px">
     </div>
     <div class="intro">
         <ol>
@@ -587,7 +587,7 @@ Spring Boot Application</code></pre></div>
         <p>We&rsquo;ll create three isolated environments:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/nat-lab-topology.svg" alt="Lab topology: client 10.10.0.2 (nat-client, private network) connects over LAN to the NAT router 10.10.0.1 / 198.51.100.1 (nat-router), which connects over WAN to the server 198.51.100.2 (nat-server); all three networks run inside one Linux host" style="width:100%;max-width:520px">
+        <img src="../static/nat-lab-topology.svg" style="width:100%;max-width:520px">
     </div>
     <div class="intro">
         <p class="minor-heading"><strong>Download the runnable examples</strong></p>

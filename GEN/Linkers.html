@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     <div class="subheading">The Build Pipeline</div>
     <div class="svg-diagram">
-        <img src="../static/linkers-pipeline.svg" alt="Build pipeline: main.c is translated by the compiler into main.s, the assembler turns it into the object file main.o; the linker combines main.o with util.o and the archive libc.a into the executable prog; the loader maps prog into a process with text, data, heap and stack" style="width:100%;max-width:760px">
+        <img src="../static/linkers-pipeline.svg" style="width:100%;max-width:760px">
     </div>
     <div class="intro">
         <div class="data-table-wrap"><table class="data-table">
@@ -243,7 +243,7 @@ done:   ret                    <span class="code-comment">; 1 byte</span></code>
         <div class="step"><div class="step-title">Write the executable</div><div class="step-body">Emit the file with program headers describing how to load it, plus the entry-point address.</div></div>
     </div>
     <div class="svg-diagram">
-        <img src="../static/linkers-relocation.svg" alt="Linking two object files: the .text sections of main.o and util.o are merged into one .text section of the executable at 0x401000 and 0x401020, the .data sections into one .data section at 0x404000 and 0x404008, and the unresolved call in main is patched to call 0x401020" style="width:100%;max-width:760px">
+        <img src="../static/linkers-relocation.svg" style="width:100%;max-width:760px">
     </div>
     <div class="intro">
         <p class="minor-heading"><strong>Symbol Resolution Rules</strong></p>
@@ -336,7 +336,7 @@ LD_LIBRARY_PATH=. ./prog                   <span class="code-comment"># tell the
         <p>A program may import hundreds of functions but call only a few. Calls to external functions go through small stubs in the <strong>Procedure Linkage Table (PLT)</strong>, which jump through the function&rsquo;s GOT slot. Initially that slot points to the dynamic linker&rsquo;s resolver:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/linkers-plt-got.svg" alt="Lazy binding: the program calls puts@plt; the PLT stub jumps through the GOT slot for puts. On the first call the slot points to the dynamic linker's resolver, which finds puts in libc.so, writes its address into the GOT and jumps to it. Later calls go from the GOT straight to puts" style="width:100%;max-width:760px">
+        <img src="../static/linkers-plt-got.svg" style="width:100%;max-width:760px">
     </div>
     <div class="intro">
         <ol>

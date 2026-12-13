@@ -12,7 +12,7 @@
 
     <div class="subheading">JVM Architecture Overview</div>
     <div class="section-diagram">
-        <img src="../static/jvm-architecture-overview.svg" alt="JVM overview: JVM language classes go to the class loader, which works with JVM memory (method area, heap, JVM language stacks, PC registers, native method stacks); the execution engine uses JVM memory and calls native method libraries through the native method interface" style="width:100%;max-width:900px">
+        <img src="../static/jvm-architecture-overview.svg" style="width:100%;max-width:900px">
     </div>
     <div class="intro">
         <p>The Java Virtual Machine (JVM) runs compiled bytecode (<code>.class</code> files). It does not care which language produced the bytecode, so Java, Kotlin, Scala and Groovy classes all run on the same JVM. At a high level the JVM has four parts.</p>
@@ -28,7 +28,7 @@
 
     <div class="subheading">JVM Architecture in Detail</div>
     <div class="section-diagram">
-        <img src="../static/jvm-architecture-detailed.svg" alt="Class loader subsystem (loading by bootstrap, extension and application class loaders; linking by verify, prepare and resolve; initialization), runtime data areas (method area, heap, per-thread stacks with stack frames, PC registers, native method stack) and the execution engine (interpreter, JIT compiler with intermediate code generator, code optimizer, target code generator and profiler, garbage collection) connected to native method libraries through JNI" style="width:100%;max-width:860px">
+        <img src="../static/jvm-architecture-detailed.svg" style="width:100%;max-width:860px">
     </div>
     <div class="intro">
         <p class="minor-heading"><strong>1. Class Loader Subsystem</strong></p>
@@ -70,7 +70,7 @@
 
     <div class="subheading">JVM Memory Areas</div>
     <div class="section-diagram">
-        <img src="../static/jvm-memory-areas.svg" alt="Stack: each thread has a program counter, a stack and a native stack; a stack frame holds the return value, local variables, operand stack and a reference to the current class constant pool. Non heap: code cache and permanent generation with interned strings and the method area, whose class data holds the run-time constant pool and method code. Heap: young generation (Eden and survivor spaces, minor GC) and old or tenured generation (major GC)" style="width:100%;max-width:900px">
+        <img src="../static/jvm-memory-areas.svg" style="width:100%;max-width:900px">
     </div>
     <div class="intro">
         <p>The diagram groups JVM memory into three regions: per-thread stacks, the non-heap area and the heap.</p>

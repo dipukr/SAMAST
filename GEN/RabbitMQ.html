@@ -54,7 +54,7 @@
     </div>
 
     <div class="section-diagram">
-        <img src="../static/rabbitmq.svg" alt="PDF creation request flows from a website application (producer) through an exchange and queue inside RabbitMQ to a PDF creator worker (consumer)">
+        <img src="../static/rabbitmq.svg">
     </div>
 
     <div class="subheading">Exchanges, bindings and routing</div>
@@ -201,7 +201,7 @@
             <p>If the message routing key does not match any binding key, the message is discarded.</p>
         </div>
         <div class="scenario-figure">
-            <img src="../static/direct-exchange.svg" alt="Direct exchange: a message is routed to the queues whose binding key exactly matches its routing key">
+            <img src="../static/direct-exchange.svg">
             <p class="scenario-caption">Direct exchange: a message goes to every queue whose binding key is exactly equal to its routing key.</p>
         </div>
     </div>
@@ -242,7 +242,7 @@
             </ul>
         </div>
         <div class="scenario-figure">
-            <img src="../static/topic-exchange.svg" alt="Topic exchange: a message is routed to every queue whose binding pattern matches its routing key">
+            <img src="../static/topic-exchange.svg">
             <p class="scenario-caption">Topic exchange: a message goes to one or many queues whose routing pattern matches its routing key.</p>
         </div>
     </div>
@@ -282,7 +282,7 @@
             <p>A message is sent to the exchange sport_news. The message is routed to all queues (Queue A, Queue B, Queue C) because all queues are bound to the exchange. Provided routing keys are ignored.</p>
         </div>
         <div class="scenario-figure">
-            <img src="../static/fanout-exchange.svg" alt="Fanout exchange: a message is copied to every queue bound to the exchange">
+            <img src="../static/fanout-exchange.svg">
             <p class="scenario-caption">Fanout exchange: every queue bound to the exchange receives its own copy of the message.</p>
         </div>
     </div>
@@ -314,7 +314,7 @@
             <p>It's worth noting that in a header exchange, the actual order of the key-value pairs in the message is irrelevant.</p>
         </div>
         <div class="scenario-figure">
-            <img src="../static/headers-exchange.svg" alt="Headers exchange: three messages are routed to queues whose binding arguments match their headers">
+            <img src="../static/headers-exchange.svg">
             <p class="scenario-caption">Headers exchange: messages are routed to queues whose binding arguments match the message headers. The order of the headers does not matter.</p>
         </div>
     </div>

@@ -51,7 +51,7 @@
         <p class="minor-heading"><strong>Chain of Responsibility &mdash; Request flow</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/cor-expense-flow.svg" alt="An expense request goes to the Team Lead, who approves up to 1,000 or forwards to the Manager, who approves up to 10,000 or forwards to the Director, who approves up to 1,00,000 or rejects" style="width:100%;max-width:860px">
+        <img src="../static/cor-expense-flow.svg" style="width:100%;max-width:860px">
     </div>
     <div class="intro">
         <p>Each approver handles requests within their authority and delegates larger requests to the next approver.</p>
@@ -272,7 +272,7 @@ lead.setNext(manager).setNext(director).setNext(vp);</code></pre></div>
         <p class="minor-heading"><strong>API middleware chain</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/cor-middleware.svg" alt="An HTTP request passes through the logging, authentication, authorization and validation handlers before reaching the controller" style="width:100%;max-width:420px">
+        <img src="../static/cor-middleware.svg" style="width:100%;max-width:420px">
     </div>
     <div class="callout callout-note"><p>Any middleware can terminate the chain early, for example by returning HTTP 401 or 403.</p></div>
     <div class="intro">
@@ -473,14 +473,14 @@ Alert: Database connection failed</code></pre></div>
         <p class="minor-heading"><strong>First matching handler</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/cor-first-match.svg" alt="Variation A: Handler A forwards to Handler B, which handles the request and stops; Handler C is skipped" style="width:100%;max-width:760px">
+        <img src="../static/cor-first-match.svg" style="width:100%;max-width:760px">
     </div>
     <div class="intro">
         <p>Only Handler B processes the request. Handler C is skipped.</p>
         <p class="minor-heading"><strong>Processing pipeline</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/cor-pipeline.svg" alt="Variation B: Handler A, Handler B and Handler C each process the request and forward it" style="width:100%;max-width:560px">
+        <img src="../static/cor-pipeline.svg" style="width:100%;max-width:560px">
     </div>
     <div class="intro">
         <p>All three handlers process the request and continue forwarding.</p>

@@ -42,7 +42,7 @@
     </div>
 
     <div class="svg-diagram">
-        <img src="../static/outbox.svg" alt="Outbox pattern flow: the order service saves the order and the outbox event in one local transaction; a relay (poller or Debezium CDC) reads unsent outbox rows and publishes them to Kafka, from which consumers read" style="width:100%;max-width:820px">
+        <img src="../static/outbox.svg" style="width:100%;max-width:820px">
     </div>
     <div class="intro">
         <p>The business row and the event commit together &mdash; or neither does. A relay ships the events afterward.</p>

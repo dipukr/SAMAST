@@ -29,7 +29,7 @@
         <p><strong>Basic structure.</strong> A Composite stores children through the Component abstraction, allowing nesting at any depth.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/composite-structure.svg" alt="Component at the top with Leaf and Composite below; the Composite contains Component children, which can be Leaves or Composites" style="width:100%;max-width:600px">
+        <img src="../static/composite-structure.svg" style="width:100%;max-width:600px">
     </div>
     <div class="callout callout-note"><p><strong>Key idea:</strong> Instead of writing separate logic for an individual object and a group of objects, we create a common abstraction that supports both.</p></div>
     <div class="intro">
@@ -107,7 +107,7 @@
         <p>Think about the following structure:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/composite-folder-tree.svg" alt="Root Folder containing file1.txt and Images Folder; Images Folder contains a.png and b.png" style="width:100%;max-width:600px">
+        <img src="../static/composite-folder-tree.svg" style="width:100%;max-width:600px">
     </div>
     <div class="intro">
         <p>When you call <code>rootFolder.getSize();</code> the following happens:</p>
@@ -260,7 +260,7 @@ printDetails(root);      <span class="code-comment">Works</span></code></pre></d
         <p>Modern GUI frameworks often organize UI elements as hierarchical trees. Consider an application screen:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/composite-gui-screen.svg" alt="User Registration screen: a Personal Information panel with name and email labels and fields and an Action panel with Submit and Cancel buttons" style="width:100%;max-width:760px">
+        <img src="../static/composite-gui-screen.svg" style="width:100%;max-width:760px">
     </div>
     <div class="intro">
         <p>A screen consists of nested panels, labels, inputs and buttons. Here:</p>
@@ -339,7 +339,7 @@ Rendering Button: Login</code></pre></div>
         <p>Suppose you're building an e-commerce application. A customer can purchase either individual products or bundles containing products and other bundles. For example:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/composite-product-bundle.svg" alt="Office Bundle (45,000) containing a Laptop (40,000) and an Accessory Bundle (5,000) with a Mouse (1,000) and a Keyboard (4,000)" style="width:100%;max-width:600px">
+        <img src="../static/composite-product-bundle.svg" style="width:100%;max-width:600px">
     </div>
     <div class="intro">
         <p class="minor-heading"><strong>Implementation</strong></p>

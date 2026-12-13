@@ -34,7 +34,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>Trees are built from an array in <strong>heap order</strong>: the children of index <code>i</code> sit at <code>2i + 1</code> and <code>2i + 2</code>, and <code>null</code> marks a missing node.</p>
         <p><strong>Input:</strong> <code>[40, 20, 70, 10, 30, 60, 90]</code></p>
         <p><strong>Output:</strong> the tree below, used as the sample in most sections.</p>
-        <div class="flex-col bordered"><p class="small muted bold">SAMPLE TREE</p><div class="figure-box"><img src="../static/binarytree-sample.svg" alt="Binary tree with root 40 at index 0; its left child 20 (index 1) has children 10 and 30 (indices 3 and 4); its right child 70 (index 2) has children 60 and 90 (indices 5 and 6)." style="width:100%;max-width:560px"></div><p class="caption">Node values with their heap-order array index <code>i</code>; the children of <code>i</code> are at <code>2i + 1</code> and <code>2i + 2</code>.</p></div>
+        <div class="flex-col bordered"><p class="small muted bold">SAMPLE TREE</p><div class="figure-box"><img src="../static/binarytree-sample.svg" style="width:100%;max-width:560px"></div><p class="caption">Node values with their heap-order array index <code>i</code>; the children of <code>i</code> are at <code>2i + 1</code> and <code>2i + 2</code>.</p></div>
         <p>The iterative version creates every node first, then links each one to its children by index. The recursive version builds index <code>i</code> and asks itself for the subtrees at <code>2i + 1</code> and <code>2i + 2</code>.</p>
         <p>Time <span class="math" data-tex="O(n)">O(n)</span>, space <span class="math" data-tex="O(n)">O(n)</span>.</p>
     </div>

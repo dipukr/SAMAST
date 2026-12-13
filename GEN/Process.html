@@ -85,7 +85,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>A Java application may look like:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/process-jvm-threads.svg" alt="A Java payment service process, PID 4200, with one JVM virtual address space: a main thread, an HTTP worker and a GC thread each with its own stack and registers, sharing heap, code, file descriptors and sockets" style="width:100%;max-width:720px">
+        <img src="../static/process-jvm-threads.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p><strong>Important Linux detail:</strong> Linux represents each schedulable thread using a <code>task_struct</code>. Threads belonging to the same process can share address-space and resource structures. Therefore, a textbook process control block is a useful abstraction, but Linux&rsquo;s actual implementation is more flexible.</p>
@@ -93,7 +93,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     <div class="subheading">Process Architecture: How a Process Fits into the OS</div>
     <div class="svg-diagram">
-        <img src="../static/process-architecture.svg" alt="Layered view: user applications such as Java, Python, browsers and shells call the system call interface (fork, execve, read, write, wait), which enters the kernel; process management connects to the CPU scheduler, virtual memory manager and file system and I/O, which drive the hardware: CPU cores, RAM, storage and devices" style="width:100%;max-width:720px">
+        <img src="../static/process-architecture.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p>The kernel has several responsibilities:</p>
@@ -114,7 +114,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p class="minor-heading"><strong>The five-state process model</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/process-states.svg" alt="Five-state process model: NEW is admitted to READY, the scheduler dispatches it to RUNNING, preemption or yield returns it to READY, waiting for I/O or an event moves it to BLOCKED or WAITING, the event completing returns it to READY, and exit moves it to TERMINATED" style="width:100%;max-width:1000px">
+        <img src="../static/process-states.svg" style="width:100%;max-width:1000px">
     </div>
     <div class="intro">
         <div class="data-table-wrap"><table class="data-table">
@@ -232,7 +232,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>Conceptually:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/process-linux-structures.svg" alt="Linux task_struct points to mm_struct for the virtual address space, files_struct for open file descriptors and sched_entity for scheduling information; mm_struct uses a maple tree of virtual memory regions for code, heap, stack and shared libraries" style="width:100%;max-width:1000px">
+        <img src="../static/process-linux-structures.svg" style="width:100%;max-width:1000px">
     </div>
     <div class="intro">
         <p>Two threads belonging to the same process generally share the <code>mm_struct</code> and appropriate resource tables, while each has its own execution state.</p>
@@ -244,7 +244,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>A simplified layout of a typical native program is shown below.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/process-memory-layout.svg" alt="Process memory layout from higher to lower virtual addresses: stack, memory-mapped region, heap, BSS, data, and text or code" style="width:100%;max-width:1000px">
+        <img src="../static/process-memory-layout.svg" style="width:100%;max-width:1000px">
     </div>
     <div class="intro">
         <p>Conceptual layout only. Actual addresses, mapping order and stack locations depend on architecture, OS and ASLR. Multithreaded processes have multiple stacks.</p>
@@ -275,7 +275,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>Two processes can use the same virtual address while the addresses map to different physical memory.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/process-virtual-memory.svg" alt="Process A and process B both use virtual address 0x1000, but page table A maps it to physical frame 42 and page table B maps it to physical frame 91" style="width:100%;max-width:1000px">
+        <img src="../static/process-virtual-memory.svg" style="width:100%;max-width:1000px">
     </div>
     <div class="intro">
         <p>This is how memory isolation works at a high level.</p>
@@ -319,7 +319,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>A typical process lifecycle is:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/process-fork-exec.svg" alt="The shell calls fork, the kernel allocates the child and returns its PID to the parent and 0 to the child; the child calls execve to run ls and later exits; the shell calls waitpid to collect the status and reap the child" style="width:100%;max-width:1000px">
+        <img src="../static/process-fork-exec.svg" style="width:100%;max-width:1000px">
     </div>
     <div class="intro">
         <p>The parent and child may execute concurrently; their precise ordering is determined by scheduling.</p>
@@ -354,7 +354,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p><strong>Normally, no.</strong> Linux uses <em>Copy-on-Write</em> to avoid eagerly duplicating ordinary writable memory pages. The parent and child initially share suitable physical pages, and a private copy is created when a shared copy-on-write page is written.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/process-cow.svg" alt="Copy-on-write: right after fork, the parent and child page tables share one physical page through read-only mappings; when the child writes, a COW fault gives it a copied page while the parent keeps the original" style="width:100%;max-width:1000px">
+        <img src="../static/process-cow.svg" style="width:100%;max-width:1000px">
     </div>
     <div class="intro">
         <p>The diagram simplifies page permissions and mappings. Shared-memory mappings do not necessarily follow private COW behavior.</p>
@@ -419,7 +419,7 @@ Parent: 100</code></pre>
         <p>A <strong>process</strong> is a resource container and an execution environment. A <strong>thread</strong> is an execution path within that process.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/concurrency2-process-threads.svg" alt="Process memory and thread structure: three threads, each with its own registers, program counter and private stack, sharing the heap, global variables, code, open files and virtual address space" style="width:100%;max-width:720px">
+        <img src="../static/concurrency2-process-threads.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p class="minor-heading"><strong>Each thread has its own</strong></p>
@@ -469,7 +469,7 @@ Parent: 100</code></pre>
         <p>From an OS perspective, a simplified thread lifecycle contains five major states.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/concurrency2-thread-states.svg" alt="Simplified OS scheduling-state model: New, Ready, Running, Blocked and Terminated with admit, dispatch, preempt, wait and wake-up transitions" style="width:100%;max-width:720px">
+        <img src="../static/concurrency2-thread-states.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p>Simplified OS scheduling-state model.</p>
@@ -506,7 +506,7 @@ Parent: 100</code></pre>
         <p class="minor-heading"><strong>Scheduler queue flow</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/process-scheduler-queues.svg" alt="A new runnable task enters the ready queue, the CPU scheduler dispatches it to a CPU core; time-slice preemption returns it to the ready queue, a blocking operation moves it to the wait queue until a wakeup event, and it can exit" style="width:100%;max-width:1000px">
+        <img src="../static/process-scheduler-queues.svg" style="width:100%;max-width:1000px">
     </div>
     <div class="intro">
         <p class="minor-heading"><strong>Scheduler vs. Dispatcher</strong></p>
@@ -537,7 +537,7 @@ CPU running Task B</code></pre>
         <p class="minor-heading"><strong>Context-switch workflow</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/process-context-switch.svg" alt="Task A is preempted or blocks; the kernel scheduler preserves its context, updates its state, selects Task B, switches address space if needed, restores B and resumes it" style="width:100%;max-width:1000px">
+        <img src="../static/process-context-switch.svg" style="width:100%;max-width:1000px">
     </div>
     <div class="intro">
         <p class="minor-heading"><strong>Simplified scheduling algorithm</strong></p>
@@ -712,7 +712,7 @@ run until the burst completes</code></pre>
         <p class="minor-heading"><strong>FCFS</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/process-gantt-fcfs.svg" alt="FCFS Gantt chart: P1 runs 0 to 8, P2 runs 8 to 12, P3 runs 12 to 14" style="width:100%;max-width:1000px">
+        <img src="../static/process-gantt-fcfs.svg" style="width:100%;max-width:1000px">
     </div>
     <div class="intro">
         <p>P1: 0–8 · P2: 8–12 · P3: 12–14</p>
@@ -723,7 +723,7 @@ run until the burst completes</code></pre>
         <p class="minor-heading"><strong>SJF (non-preemptive)</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/process-gantt-sjf.svg" alt="Non-preemptive SJF Gantt chart: P1 runs 0 to 8, P3 runs 8 to 10, P2 runs 10 to 14" style="width:100%;max-width:1000px">
+        <img src="../static/process-gantt-sjf.svg" style="width:100%;max-width:1000px">
     </div>
     <div class="intro">
         <p>P1: 0–8 · P3: 8–10 · P2: 10–14</p>
@@ -748,7 +748,7 @@ run until the burst completes</code></pre>
         <p class="minor-heading"><strong>Round Robin (quantum = 2)</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/process-gantt-rr.svg" alt="Round Robin Gantt chart with quantum 2: P1, P2, P3, P1, P2, P1, P1 in two-unit slices" style="width:100%;max-width:1000px">
+        <img src="../static/process-gantt-rr.svg" style="width:100%;max-width:1000px">
     </div>
     <div class="intro">
         <p>Each segment is 2 time units. P3 finishes at 6, P2 at 10, P1 at 14.</p>
@@ -764,7 +764,7 @@ run until the burst completes</code></pre>
         <p class="minor-heading"><strong>Compare the algorithms</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/process-waiting-chart.svg" alt="Bar chart of average waiting time: FCFS 5.67, SJF 5, SRTF 2.67, Round Robin with quantum 2 4.33; lower is better" style="width:100%;max-width:1000px">
+        <img src="../static/process-waiting-chart.svg" style="width:100%;max-width:1000px">
     </div>
     <div class="intro">
         <p>SRTF gives the lowest average waiting time for this specific workload, but it is not necessarily the best real-world policy. Fairness, responsiveness, deadlines, throughput, and predictability are also important.</p>
@@ -898,7 +898,7 @@ Average waiting=4.33, turnaround=9.00</code></pre>
         <p class="minor-heading"><strong>Example: Parent-child IPC through a pipe</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/process-pipe.svg" alt="The child process writes into a kernel pipe buffer and the parent process reads from it" style="width:100%;max-width:1000px">
+        <img src="../static/process-pipe.svg" style="width:100%;max-width:1000px">
     </div>
     <div class="intro">
         <p>Here is a Linux/Unix example.</p>
@@ -982,7 +982,7 @@ thread.start();</code></pre>
         <p>Imagine three Spring Boot microservices running on one Linux server.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/process-spring-jvms.svg" alt="Three Spring Boot JVM processes on one Linux system, an API gateway, an order service and a payment service, each with threads scheduled by the Linux CPU scheduler, calling each other over HTTP and TCP" style="width:100%;max-width:1000px">
+        <img src="../static/process-spring-jvms.svg" style="width:100%;max-width:1000px">
     </div>
     <div class="intro">
         <p>Each JVM process normally has its own:</p>

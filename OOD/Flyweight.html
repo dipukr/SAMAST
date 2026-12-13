@@ -43,7 +43,7 @@
         <p class="minor-heading"><strong>Without Flyweight</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/flyweight-without.svg" alt="Without Flyweight: Tree 1, Tree 2 and Tree 3 each store their own x and y plus a repeated copy of name Oak, color Green and texture oak.png" style="width:100%;max-width:640px">
+        <img src="../static/flyweight-without.svg" style="width:100%;max-width:640px">
     </div>
     <div class="intro">
         <p>The important observation is that <code>name</code>, <code>color</code> and <code>texture</code> are common to all trees of the same type, while <code>x</code> and <code>y</code> are different for each tree.</p>
@@ -81,7 +81,7 @@
         <p class="minor-heading"><strong>With Flyweight</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/flyweight-with.svg" alt="With Flyweight: Tree 1, Tree 2 and Tree 3 store only x and y and all reference one shared TreeType holding name Oak, color Green and texture oak.png" style="width:100%;max-width:640px">
+        <img src="../static/flyweight-with.svg" style="width:100%;max-width:640px">
     </div>
     <div class="intro">
         <p>Now each tree stores only its individual position and a reference to the common <code>TreeType</code> object.</p>
@@ -94,7 +94,7 @@
         <p>The pattern usually involves four participants.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/flyweight-structure.svg" alt="Forest (client) holds Trees and uses TreeTypeFactory; each Tree stores x and y and references a TreeType; the factory caches TreeTypes in a map and returns them from getTreeType" style="width:100%;max-width:720px">
+        <img src="../static/flyweight-structure.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro font-size-16"><ul>
         <li><strong>Flyweight (<code>TreeType</code>)</strong> &mdash; Holds the shared intrinsic state.</li>
@@ -244,7 +244,7 @@ First two trees share the same type: true</code></pre></div>
         <p>Suppose each lightweight context takes 24 bytes and ignore additional collection, reference and JVM overhead.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/flyweight-memory.svg" alt="Illustrative memory: without Flyweight 500 MB (100,000 objects times 5 KB of duplicated type data); with Flyweight about 2.41 MB (100,000 contexts times 24 B plus 2 shared types times 5 KB)" style="width:100%;max-width:720px">
+        <img src="../static/flyweight-memory.svg" style="width:100%;max-width:720px">
     </div>
     <div class="callout callout-note"><p>Illustrative calculation, not a measured Java heap benchmark. The actual savings depend on how much duplicated data your objects contain.</p></div>
     <div class="intro">

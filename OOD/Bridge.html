@@ -45,13 +45,13 @@
         <p><strong>Without Bridge Pattern (Inheritance Approach)</strong>, we might create classes like:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/bridge-inheritance-tree.svg" alt="Remote base class with one subclass per remote and device combination" style="width:100%;max-width:660px">
+        <img src="../static/bridge-inheritance-tree.svg" style="width:100%;max-width:660px">
     </div>
     <div class="intro">
         <p>Now suppose we introduce a Projector and a Smart Remote. We need classes such as:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/bridge-class-explosion.svg" alt="Remote types by device types: four existing classes plus five new ones after adding Projector and Smart Remote" style="width:100%;max-width:736px">
+        <img src="../static/bridge-class-explosion.svg" style="width:100%;max-width:736px">
     </div>
     <div class="intro">
         <p>This is called the <strong>class explosion problem</strong>.</p>
@@ -74,7 +74,7 @@
         <p>New remotes and new devices can be added independently without cross-multiplying classes.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/bridge-two-hierarchies.svg" alt="Remote hierarchy and Device hierarchy, connected by a has-a reference from Remote to Device" style="width:100%;max-width:820px">
+        <img src="../static/bridge-two-hierarchies.svg" style="width:100%;max-width:820px">
     </div>
     <div class="intro">
         <p>A <code>Remote</code> stores a reference to a <code>Device</code> and delegates device-specific operations to that object.<br> We can combine them dynamically:</p>
@@ -288,13 +288,13 @@ Radio turned OFF</code></pre></div>
         <p><strong>When inheritance causes too many subclasses.</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/bridge-report-explosion.svg" alt="Report types by export formats: six combination classes" style="width:100%;max-width:736px">
+        <img src="../static/bridge-report-explosion.svg" style="width:100%;max-width:736px">
     </div>
     <div class="intro">
         <p>Instead, create:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/bridge-report-hierarchies.svg" alt="Report hierarchy and ReportExporter hierarchy, connected by a has-a reference" style="width:100%;max-width:820px">
+        <img src="../static/bridge-report-hierarchies.svg" style="width:100%;max-width:820px">
     </div>
     <div class="intro">
         <p>The <code>Report</code> abstraction holds a <code>ReportExporter</code> reference. Adding <code>ExcelExporter</code> would not require a new subclass for every report type.</p>
@@ -317,7 +317,7 @@ Radio turned OFF</code></pre></div>
         <p>Without Bridge, we might create:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/bridge-notification-explosion.svg" alt="Notification types by delivery channels: six combination classes" style="width:100%;max-width:760px">
+        <img src="../static/bridge-notification-explosion.svg" style="width:100%;max-width:760px">
     </div>
     <div class="intro">
         <p>Let's solve this with Bridge. <strong>Implementation hierarchy:</strong></p>

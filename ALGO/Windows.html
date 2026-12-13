@@ -857,7 +857,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p class="math-display"><span class="math" data-tex="F(k)=\text{number of subarrays with at most }k\text{ distinct values}" data-display="1">F(k)=number of subarrays with at most k distinct values</span></p>
         <p>Then:</p>
         <p class="math-display"><span class="math" data-tex="\boxed{\text{Exactly}(k)=F(k)-F(k-1)}" data-display="1">Exactly(k)=F(k)−F(k−1)</span></p>
-        <div class="flex-col bordered"><p class="heading-text text-md">Why the subtraction works</p><div class="figure-box"><img src="../static/swindow-exactly-k.svg" alt="At most K distinct At most K − 1 0, 1, …, K−1 distinct Exactly K difference" style="width:100%;max-width:614px"></div><p class="math-display"><span class="math" data-tex="|\text{AtMost}(K)\setminus\text{AtMost}(K-1)|" data-display="1">∣AtMost(K)∖AtMost(K−1)∣</span></p><p class="caption">The difference removes all subarrays with fewer than K distinct values.</p></div>
+        <div class="flex-col bordered"><p class="heading-text text-md">Why the subtraction works</p><div class="figure-box"><img src="../static/swindow-exactly-k.svg" style="width:100%;max-width:614px"></div><p class="math-display"><span class="math" data-tex="|\text{AtMost}(K)\setminus\text{AtMost}(K-1)|" data-display="1">∣AtMost(K)∖AtMost(K−1)∣</span></p><p class="caption">The difference removes all subarrays with fewer than K distinct values.</p></div>
     </div>
     <div class="section code-section">
         <div class="code-wrapper">
@@ -1481,7 +1481,7 @@ k = 3</code></pre>
         <p>When a new value arrives:</p>
         <ol><li>Remove expired indices from the front.</li><li>Remove smaller or equal values from the back.</li><li>Insert the new index at the back.</li><li>Read the front as the current maximum.</li></ol>
         <p class="minor-heading"><strong>High-quality deque state diagram</strong></p>
-        <div class="flex-col bordered"><p class="small muted bold">MONOTONIC DEQUE — EXAMPLE WINDOW</p><div class="figure-box"><img src="../static/swindow-deque-state.svg" alt="Array index 0 1 index 1 3 index 2 -1 index 3 -3 index 4 5 index 5 3 index 6 6 index 7 7 Current window [−3, 5, 3] Deque (front → back) index 4 5 index 5 3 Front = 5 Current maximum Indices 4 and 5 remain; index 3 (value −3) was dominated by 5." style="width:100%;max-width:614px"></div><p class="caption">The deque stores only candidates that might become maximum values of a present or future window.</p></div>
+        <div class="flex-col bordered"><p class="small muted bold">MONOTONIC DEQUE — EXAMPLE WINDOW</p><div class="figure-box"><img src="../static/swindow-deque-state.svg" style="width:100%;max-width:614px"></div><p class="caption">The deque stores only candidates that might become maximum values of a present or future window.</p></div>
         <p class="minor-heading"><strong>Why can smaller elements be removed permanently?</strong></p>
         <p>Suppose an earlier element has value 2 and a later element has value 5.</p>
         <p>As long as the earlier 2 remains in any future window, the later 5 will also remain in that window.</p>
@@ -1647,7 +1647,7 @@ target = 5</code></pre>
         <p class="math-display"><span class="math" data-tex="P[i]\le P[j]-K" data-display="1">P[i]≤P[j]−K</span></p>
         <p>For each ending prefix index <code>j</code>, find a suitable earlier prefix index <code>i</code> that makes the subarray as short as possible.</p>
         <p>Maintain candidate prefix indices in a deque with increasing prefix-sum values.</p>
-        <div class="flex-col bordered"><p class="small muted bold">PREFIX SUM TRANSFORMATION</p><div class="figure-box"><img src="../static/swindow-prefix-sums.svg" alt="Original array 2 -1 2 Accumulate prefix sums Prefix sums P 0 2 1 3 P[3] − P[0] = 3 Valid length = 3" style="width:100%;max-width:614px"></div></div>
+        <div class="flex-col bordered"><p class="small muted bold">PREFIX SUM TRANSFORMATION</p><div class="figure-box"><img src="../static/swindow-prefix-sums.svg" style="width:100%;max-width:614px"></div></div>
         <p>The two important deque operations are:</p>
         <p><strong>Front removal:</strong> If <code>prefix[j] - prefix[front] &gt;= K</code>, record the length and remove that front index. For future endpoints, a later starting index is preferable.</p>
         <p><strong>Back removal:</strong> If <code>prefix[j] &lt;= prefix[back]</code>, the older index at the back is dominated: the new index is both later and has an equal or smaller prefix sum.</p>

@@ -192,7 +192,7 @@ const cycle=player('cycle',drawCycle);function buildCycle(){const entry=Number($
         <p>Consider a linked list containing four integers: 10, 20, 30 and 40.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/ll-basic-structure.svg" alt="A linked list of four nodes 10, 20, 30 and 40: each node stores a value and a reference to the next node, head points to the first node and the last node points to null" style="width:100%;max-width:680px">
+        <img src="../static/ll-basic-structure.svg" style="width:100%;max-width:680px">
     </div>
     <div class="intro">
         <p>Each node stores a value and a reference to the next node. The last node points to null.</p>
@@ -246,20 +246,20 @@ second.next = third;
         <p class="minor-heading"><strong>Array — contiguous storage of elements</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/ll-array-memory.svg" alt="Array: elements stored in contiguous memory, with illustrative addresses for 4-byte integers" style="width:100%;max-width:650px">
+        <img src="../static/ll-array-memory.svg" style="width:100%;max-width:650px">
     </div>
     <div class="intro">
         <p>Illustrative memory addresses for an array of 4-byte integers.</p>
         <p class="minor-heading"><strong>Linked list — independently allocated nodes</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/ll-linked-memory.svg" alt="Linked list: independently allocated nodes at scattered conceptual addresses, connected by next references" style="width:100%;max-width:650px">
+        <img src="../static/ll-linked-memory.svg" style="width:100%;max-width:650px">
     </div>
 	<div class="intro">
         <p class="minor-heading"><strong>Physical vs logical order</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/ll-array-contiguous-slots-and-independently.svg" alt="Array contiguous slots and independently allocated linked nodes. Illustrative addresses only. Java does not expose raw object addresses; garbage collection may relocate objects." style="width:100%;max-width:720px">
+        <img src="../static/ll-array-contiguous-slots-and-independently.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p>The addresses are conceptual: JVM manages actual object placement and may move objects during garbage collection.</p>
@@ -286,28 +286,28 @@ second.next = third;
         <p class="minor-heading"><strong>Singly linked list</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/ll-type-singly.svg" alt="Singly linked list: each node has a next reference, and the last node points to null" style="width:100%;max-width:630px">
+        <img src="../static/ll-type-singly.svg" style="width:100%;max-width:630px">
     </div>
     <div class="intro">
         <p>Each node contains a <code>next</code> reference. Traversal is possible only in the forward direction.</p>
         <p class="minor-heading"><strong>Doubly linked list</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/ll-type-doubly.svg" alt="Doubly linked list: each node has prev and next references" style="width:100%;max-width:630px">
+        <img src="../static/ll-type-doubly.svg" style="width:100%;max-width:630px">
     </div>
     <div class="intro">
         <p>Each node contains <code>prev</code> and <code>next</code> references, allowing traversal in both directions.</p>
         <p class="minor-heading"><strong>Circular singly linked list</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/ll-type-circular-singly.svg" alt="Circular singly linked list: the last node points back to the first node" style="width:100%;max-width:630px">
+        <img src="../static/ll-type-circular-singly.svg" style="width:100%;max-width:630px">
     </div>
     <div class="intro">
         <p>The last node points back to the first node instead of null.</p>
         <p class="minor-heading"><strong>Circular doubly linked list</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/ll-type-circular-doubly.svg" alt="Circular doubly linked list: bidirectional links with the last node connected back to the first" style="width:100%;max-width:630px">
+        <img src="../static/ll-type-circular-doubly.svg" style="width:100%;max-width:630px">
     </div>
     <div class="intro">
         <p>Combines bidirectional traversal with circular connectivity.</p>
@@ -318,14 +318,14 @@ second.next = third;
 		<br> and blocks may be partly empty.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/ll-variant-unrolled.svg" alt="Unrolled linked list: each node holds an array of up to four elements; 10, 20, 30 in the first node and 40, 50 in the second" style="width:100%;max-width:686px">
+        <img src="../static/ll-variant-unrolled.svg" style="width:100%;max-width:686px">
     </div>
     <div class="intro">
         <p class="minor-heading"><strong>Intrusive linked list</strong></p>
         <p>The link fields live inside the stored object instead of a separate <code>Node</code>. This saves one allocation per element and lets an object unlink itself in O(1): common in operating-system kernels and game engines. Trade-off: the data type is coupled to the list, and an object can be in only as many lists as it has link fields.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/ll-variant-intrusive.svg" alt="Intrusive list: each Order object has its own next field that points to the next Order; the last one points to null" style="width:100%;max-width:686px">
+        <img src="../static/ll-variant-intrusive.svg" style="width:100%;max-width:686px">
     </div>
     <div class="intro">
         <p class="minor-heading"><strong>Skip list</strong></p>
@@ -333,7 +333,7 @@ second.next = third;
 		<br>Trade-off: extra references per node, and the bound is expected, not guaranteed.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/ll-variant-skiplist.svg" alt="Skip list with three levels over 10, 20, 30, 40 and 50; a search for 40 goes head to 30 on the top level, drops down to level 0 and moves to 40" style="width:100%;max-width:686px">
+        <img src="../static/ll-variant-skiplist.svg" style="width:100%;max-width:686px">
     </div>
     <div class="intro">
         <p>Skip list. A search for 40 visits the grey cells.</p>
@@ -401,7 +401,7 @@ second.next = third;
         <p>Set the new node&rsquo;s next to the old head, then replace head. If the list was empty, tail must also become the new node.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/ll-singly-linked-list-2.svg" alt="Singly linked list. After inserting 5: new.next = oldHead; head = new." style="width:100%;max-width:686px">
+        <img src="../static/ll-singly-linked-list-2.svg" style="width:100%;max-width:686px">
     </div>
     <div class="section code-section">
         <div class="code-wrapper">
@@ -537,7 +537,7 @@ victim.next = <span class="code-keyword">null</span>;</code></pre>
         <p>A doubly linked list makes backward navigation possible. With the node already known, removal is O(1), including tail removal. For a middle insertion or removal, both adjacent links must be updated.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/ll-doubly-linked-list.svg" alt="Doubly linked list: each node has prev and next references; the first node's prev and the last node's next are null." style="width:100%;max-width:686px">
+        <img src="../static/ll-doubly-linked-list.svg" style="width:100%;max-width:686px">
     </div>
     <div class="section code-section">
         <div class="code-wrapper">
@@ -668,7 +668,7 @@ victim.next = <span class="code-keyword">null</span>;</code></pre>
         <p>A circular singly linked list can store only tail: head is <code>tail.next</code>. A one-element ring has <code>tail.next == tail</code>. Use a do-while traversal, bounded iteration or an explicit stopping condition; a null-based loop would never terminate.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/ll-circular-singly-linked-list.svg" alt="Circular singly linked list: the last node's next points back to the head." style="width:100%;max-width:686px">
+        <img src="../static/ll-circular-singly-linked-list.svg" style="width:100%;max-width:686px">
     </div>
     <div class="intro">
         <p>Circular singly linked list.</p>
@@ -723,7 +723,7 @@ victim.next = <span class="code-keyword">null</span>;</code></pre>
         <p>A sentinel is a special node that is never returned as a data element. Initially its next and prev point to itself. Inserting between any two adjacent nodes follows the same four assignments; deleting a real node uses two assignments. The sentinel is never removed.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/ll-circular-doubly-linked-list-2.svg" alt="Circular doubly linked list. S represents the sentinel; the circular links connect the final node back to S. Head and tail labels here indicate traversal endpoints, not separate required fields." style="width:100%;max-width:686px">
+        <img src="../static/ll-circular-doubly-linked-list-2.svg" style="width:100%;max-width:686px">
     </div>
     <div class="intro">
         <p>S represents the sentinel; the circular links connect the final node back to S. Head and tail labels here indicate traversal endpoints, not separate required fields.</p>
@@ -798,7 +798,7 @@ n.prev = n.next = <span class="code-keyword">null</span>;</code></pre>
         </div>
     </div>
     <div class="svg-diagram">
-        <img src="../static/ll-reversal-loop-invariant.svg" alt="Reversal loop invariant. After processing 10 and 20, the two chains are separate. The saved suffix prevents data loss." style="width:100%;max-width:720px">
+        <img src="../static/ll-reversal-loop-invariant.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p>After processing 10 and 20, the two chains are separate. The saved suffix prevents data loss.</p>
@@ -1070,7 +1070,7 @@ list.remove(<span class="code-class">Integer</span>.valueOf(<span class="code-nu
         <p class="minor-heading"><strong>LRU architecture</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/ll-hash-map-references-doubly-linked-cache.svg" alt="Hash map references doubly linked cache entries. Hash lookup and list rewiring work together. A plain linked list alone would require linear key lookup." style="width:100%;max-width:700px">
+        <img src="../static/ll-hash-map-references-doubly-linked-cache.svg" style="width:100%;max-width:700px">
     </div>
     <div class="intro">
         <p>Hash lookup and list rewiring work together. A plain linked list alone would require linear key lookup.</p>

@@ -69,7 +69,7 @@
         <p>Consider an e-commerce application where an order moves through several states:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/state-order-lifecycle.svg" alt="Order lifecycle: CREATED to PAID to SHIPPED to DELIVERED; an order can also go from CREATED to CANCELLED" style="width:100%;max-width:760px">
+        <img src="../static/state-order-lifecycle.svg" style="width:100%;max-width:760px">
     </div>
     <div class="intro">
         <p>Conceptual order lifecycle. Cancellation is allowed from CREATED; the normal path proceeds through payment, shipping and delivery.</p>
@@ -146,7 +146,7 @@
         <p>The State Pattern usually consists of three main components.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/state-structure.svg" alt="Context holds currentState and request() delegates to the State interface, which declares handle(Context); ConcreteStateA and ConcreteStateB implement handle(Context)" style="width:100%;max-width:720px">
+        <img src="../static/state-structure.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p class="minor-heading"><strong>Component 1: State interface</strong></p>
@@ -383,7 +383,7 @@ Order ORD-102: CREATED -&gt; CANCELLED</code></pre></div>
         <p>Let's trace <code>order.pay()</code>:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/state-trace.svg" alt="order.pay(): the client calls pay() on Order, which calls pay(this) on CreatedState; CreatedState calls transitionTo(PaidState); future calls use PaidState as the current state" style="width:100%;max-width:760px">
+        <img src="../static/state-trace.svg" style="width:100%;max-width:760px">
     </div>
     <div class="intro"><ol>
         <li>The client calls <code>order.pay()</code>.</li>
@@ -412,7 +412,7 @@ Order ORD-102: CREATED -&gt; CANCELLED</code></pre></div>
         <p class="minor-heading"><strong>State transitions</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/state-media.svg" alt="Media player states: start in Stopped; play() goes to Playing; pause() goes to Paused; play() from Paused resumes Playing; stop() from Playing or Paused returns to Stopped" style="width:100%;max-width:700px">
+        <img src="../static/state-media.svg" style="width:100%;max-width:700px">
     </div>
     <div class="intro">
         <p class="minor-heading"><strong>Complete Java implementation</strong></p>

@@ -55,7 +55,7 @@ streamingPlayer.play(<span class="code-string">"Inception"</span>);</code></pre>
         <p class="minor-heading"><strong>Without Facade</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/facade-without.svg" alt="Without a facade, the client calls Lights, Projector, Sound System and Streaming Player directly" style="width:100%;max-width:700px">
+        <img src="../static/facade-without.svg" style="width:100%;max-width:700px">
     </div>
     <div class="intro">
         <p>Problems:</p>
@@ -80,7 +80,7 @@ homeTheater.endMovie();</code></pre></div>
         <p class="minor-heading"><strong>With Facade</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/facade-with.svg" alt="With a facade, the client calls HomeTheaterFacade, which coordinates Lights, Projector, Sound System and Streaming Player" style="width:100%;max-width:700px">
+        <img src="../static/facade-with.svg" style="width:100%;max-width:700px">
     </div>
     <div class="intro">
         <p>Now the client knows only about <code>HomeTheaterFacade</code> and its high-level methods.</p>
@@ -249,7 +249,7 @@ Lights turned ON</code></pre></div>
         <p>Introduce an <code>OrderDetailsFacade</code>:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/facade-order-details.svg" alt="The REST controller calls OrderDetailsFacade.getOrderDetails(orderId), which calls the Order, Customer, Payment and Shipping services" style="width:100%;max-width:700px">
+        <img src="../static/facade-order-details.svg" style="width:100%;max-width:700px">
     </div>
     <div class="intro">
         <p>Now clients need only:</p>

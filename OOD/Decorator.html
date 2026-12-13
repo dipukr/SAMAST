@@ -51,7 +51,7 @@
         <p>We could create subclasses for every combination.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/decorator-inheritance-explosion.svg" alt="Coffee with subclasses MilkCoffee, CreamCoffee and ShotCoffee and below them combination subclasses MilkCreamCoffee, MilkShotCoffee and CreamShotCoffee" style="width:100%;max-width:640px">
+        <img src="../static/decorator-inheritance-explosion.svg" style="width:100%;max-width:640px">
     </div>
     <div class="intro">
         <p>Illustrative inheritance explosion: combinations require additional concrete classes.</p>
@@ -69,7 +69,7 @@
         <p>Instead of using subclasses for every combination, create a separate decorator for each ingredient.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/decorator-wrapping.svg" alt="ExtraShotDecorator wraps CreamDecorator, which wraps MilkDecorator, which wraps SimpleCoffee" style="width:100%;max-width:520px">
+        <img src="../static/decorator-wrapping.svg" style="width:100%;max-width:520px">
     </div>
     <div class="intro">
         <p>Each decorator wraps the object beneath it, adding a separate responsibility.</p>
@@ -81,7 +81,7 @@
         <p>The pattern typically involves four participants.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/decorator-structure.svg" alt="Component interface implemented by ConcreteComponent and Decorator; Decorator holds a Component; ConcreteDecorator extends Decorator" style="width:100%;max-width:720px">
+        <img src="../static/decorator-structure.svg" style="width:100%;max-width:720px">
     </div>
     <div class="section cmp"><div class="section-content">
         <table class="cmp-table centered">
@@ -245,7 +245,7 @@ Simple Coffee, Milk, Cream, Extra Shot
         <p>When <code>coffee.getCost()</code> is called, the outer decorator delegates inward until reaching the actual coffee object.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/decorator-cost-chain.svg" alt="getCost() is delegated from ExtraShotDecorator (+25) to CreamDecorator (+20) to MilkDecorator (+15) to SimpleCoffee (50), giving 110" style="width:100%;max-width:420px">
+        <img src="../static/decorator-cost-chain.svg" style="width:100%;max-width:420px">
     </div>
     <div class="intro">
         <p>The evaluation is:</p>
@@ -436,7 +436,7 @@ Execution time: 2.4 ms</code></pre></div>
         <p class="minor-heading"><strong>How the object chain works</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/decorator-payment-chain.svg" alt="Client calls processPayment() on MetricsPaymentDecorator, which delegates to LoggingPaymentDecorator, which delegates to DefaultPaymentProcessor" style="width:100%;max-width:440px">
+        <img src="../static/decorator-payment-chain.svg" style="width:100%;max-width:440px">
     </div>
     <div class="intro">
         <p>The <code>DefaultPaymentProcessor</code> is completely unaware that logging and metrics are being performed around it.</p>
@@ -453,7 +453,7 @@ Execution time: 2.4 ms</code></pre></div>
 
     <div class="subheading">Architecture</div>
     <div class="svg-diagram">
-        <img src="../static/decorator-product-architecture.svg" alt="ProductController calls ProductService, which passes through the Logging, Caching, Retry and Transactional decorators to ProductServiceImpl and then ProductDAO and the database" style="width:100%;max-width:440px">
+        <img src="../static/decorator-product-architecture.svg" style="width:100%;max-width:440px">
     </div>
     <div class="intro">
         <p>All decorators implement the same <code>ProductService</code> interface and hold a reference to another <code>ProductService</code>.</p>
@@ -657,7 +657,7 @@ productService.getProduct(<span class="code-string">"P102"</span>);</code></pre>
         <p>When configured with three maximum attempts and an initial 100 ms delay:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/decorator-retry-backoff.svg" alt="Attempt 1 fails transiently, wait 100 ms; attempt 2 fails transiently, wait 200 ms; attempt 3 succeeds and returns ProductBO" style="width:100%;max-width:720px">
+        <img src="../static/decorator-retry-backoff.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p>This example uses <strong>exponential backoff</strong>: the delay doubles after each failed attempt, up to a cap.</p>
@@ -703,7 +703,7 @@ productService.getProduct(<span class="code-string">"P102"</span>);</code></pre>
         <p>Every retry invokes the transactional decorator again, creating a fresh transaction.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/decorator-transaction-retry.svg" alt="Retry attempt 1: begin TX1, DAO fails, rollback TX1. Retry attempt 2: begin TX2, DAO succeeds, commit TX2" style="width:100%;max-width:760px">
+        <img src="../static/decorator-transaction-retry.svg" style="width:100%;max-width:760px">
     </div>
     <div class="callout callout-warning"><p><code>REQUIRES_NEW</code> is useful here to guarantee an independent transaction even when there is an existing transaction on the thread. However, it can suspend outer transactions and consume additional connections. If this service is never invoked inside an existing transaction, <code>REQUIRED</code> would also give each retry its own transaction.</p></div>
     <div class="intro">

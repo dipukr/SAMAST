@@ -124,7 +124,7 @@ document.addEventListener("DOMContentLoaded", async function () {
         <p>When creating a shipment fails, the database transaction can roll back the previous operations.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/orchestration-monolith.svg" alt="In a monolith, Order, Inventory, Payment and Shipping operations run inside one database transaction, so a failure rolls back all database operations" style="width:100%;max-width:760px">
+        <img src="../static/orchestration-monolith.svg" style="width:100%;max-width:760px">
     </div>
     <div class="intro">
         <p>Illustration assumes all operations are in one ACID transaction and no external irreversible side effects have occurred.</p>
@@ -134,7 +134,7 @@ document.addEventListener("DOMContentLoaded", async function () {
         <p>Now imagine every service owns a separate database.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/orchestration-microservices.svg" alt="In microservices, the Order, Inventory, Payment and Shipping services each commit their own local transaction to their own database" style="width:100%;max-width:760px">
+        <img src="../static/orchestration-microservices.svg" style="width:100%;max-width:760px">
     </div>
     <div class="intro">
         <p>Suppose execution produces these results:</p>
@@ -253,7 +253,7 @@ Order Confirmed</code></pre></div>
         <p>In orchestration, a central component called the <strong>Saga Orchestrator</strong> explicitly tells participants what to do.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/orchestration-commands.svg" alt="The Saga Orchestrator owns the workflow and failure handling; it sends commands to the Inventory, Payment and Shipping services, each of which runs a local transaction and returns its result" style="width:100%;max-width:760px">
+        <img src="../static/orchestration-commands.svg" style="width:100%;max-width:760px">
     </div>
     <div class="intro">
         <p>The orchestrator determines:</p>
@@ -296,7 +296,7 @@ Order Confirmed</code></pre></div>
         <p>Consider our order workflow:</p>
     </div>
     <div class="svg-diagram mermaid-diagram">
-        <img class="mermaid-fallback" src="../static/orchestration-workflow.svg" alt="Order workflow: forward path from Order Created (PENDING) through Reserve Inventory, Charge Payment and Create Shipment to Order CONFIRMED; a permanent failure starts compensation: Cancel Shipment, Refund Payment, Release Inventory, Order CANCELLED" style="width:100%;max-width:660px">
+        <img class="mermaid-fallback" src="../static/orchestration-workflow.svg" style="width:100%;max-width:660px">
         <script type="text/plain" class="mermaid-src">
 flowchart TD
     A["Order Created<br/>PENDING"] --> B["Reserve Inventory"]
@@ -325,7 +325,7 @@ flowchart TD
         <p class="minor-heading"><strong>Successful execution</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/orchestration-sequence-success.svg" alt="Successful saga sequence: the customer posts an order and gets 202 Accepted; inventory, payment and shipping each commit and reply success; the order is marked CONFIRMED" style="width:100%;max-width:712px">
+        <img src="../static/orchestration-sequence-success.svg" style="width:100%;max-width:712px">
     </div>
     <div class="intro">
         <p>Each participant commits its transaction independently.</p>
@@ -334,7 +334,7 @@ flowchart TD
         <p class="minor-heading"><strong>Failure during shipment creation</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/orchestration-sequence-failure.svg" alt="Failure during shipment creation: inventory and payment succeed, shipping fails permanently, compensation cancels the shipment, refunds the payment and releases the inventory and the order ends CANCELLED" style="width:100%;max-width:536px">
+        <img src="../static/orchestration-sequence-failure.svg" style="width:100%;max-width:536px">
     </div>
     <div class="intro">
         <p>The order cannot be considered cancelled merely because shipment creation failed.</p>
@@ -369,7 +369,7 @@ flowchart TD
     </div>
     <div class="intro"><p class="minor-heading"><strong>Application architecture</strong></p></div>
     <div class="svg-diagram">
-        <img src="../static/orchestration-architecture.svg" alt="Order Service (port 8080, orders_db) contains the Saga Orchestrator and calls the Inventory (8081, inventory_db), Payment (8082, payments_db) and Shipping (8083, shipping_db) services" style="width:100%;max-width:780px">
+        <img src="../static/orchestration-architecture.svg" style="width:100%;max-width:780px">
     </div>
     <div class="intro">
         <p>We'll use:</p>
@@ -1101,7 +1101,7 @@ CANCELLED</code></pre></div>
     </div>
     <div class="intro"><p class="minor-heading"><strong>Inventory changes for an order requesting 3 units</strong></p></div>
     <div class="svg-diagram">
-        <img src="../static/orchestration-inventory.svg" alt="Inventory changes for an order requesting 3 units: 10 available initially, 7 after reserve, 10 after release" style="width:100%;max-width:640px">
+        <img src="../static/orchestration-inventory.svg" style="width:100%;max-width:640px">
     </div>
     <div class="intro">
         <p>If the same reservation command is delivered twice, stock must remain at 7, not decrease to 4.</p>

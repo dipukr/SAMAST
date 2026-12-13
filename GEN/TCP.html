@@ -63,7 +63,7 @@ document.addEventListener("DOMContentLoaded", function () {
     <div class="subheading">Where TCP fits in the network stack</div>
 
     <div class="svg-diagram">
-        <img src="../static/tcp-network-stack.svg" alt="TCP sits between applications and IP: application layer, transport layer (TCP), internet layer (IP), link and physical layers" style="width:100%;max-width:720px">
+        <img src="../static/tcp-network-stack.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p>TCP belongs to Layer 4 of the OSI model (the Transport layer). It uses IP to move TCP segments between hosts.</p>
@@ -71,7 +71,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>Suppose a browser sends an HTTP request.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/tcp-encapsulation.svg" alt="Encapsulation: application data (HTTP request: GET /index.html); TCP adds a TCP header; IP adds an IP header; the link layer adds framing information, giving an Ethernet frame or Wi-Fi frame" style="width:100%;max-width:720px">
+        <img src="../static/tcp-encapsulation.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p>Each layer has a different responsibility.</p>
@@ -109,7 +109,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>TCP header — 32 bits per row</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/tcp-header.svg" alt="TCP header, 32 bits per row: source port and destination port; sequence number; acknowledgment number; data offset, reserved, flags and window; checksum and urgent pointer; options and padding; then the data payload" style="width:100%;max-width:720px">
+        <img src="../static/tcp-header.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p>Header layout based on RFC 9293. The payload is not part of the header.</p>
@@ -191,7 +191,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p class="minor-heading"><strong>Sequence diagram</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/tcp-diagram-1.svg" alt="Three-way handshake: client sends SYN Seq=1000, server replies SYN+ACK Seq=5000 Ack=1001, client sends ACK; both reach ESTABLISHED" style="width:100%;max-width:570px">
+        <img src="../static/tcp-diagram-1.svg" style="width:100%;max-width:570px">
     </div>
     <div class="intro">
         <p class="minor-heading"><strong>Step 1 — Client sends SYN</strong></p>
@@ -282,7 +282,7 @@ ACK = 1011</code></pre></div>
         <p class="minor-heading"><strong>Complete handshake and data example</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/tcp-diagram-2.svg" alt="Handshake followed by data: client sends HELLO (Seq=1001, Len=5) and gets ACK=1006; server sends OK (Seq=5001, Len=2) and gets ACK=5003" style="width:100%;max-width:551px">
+        <img src="../static/tcp-diagram-2.svg" style="width:100%;max-width:551px">
     </div>
     <div class="intro">
         <p>Observe that the client and server maintain independent sequence numbers.</p>
@@ -311,7 +311,7 @@ ACK = 1011</code></pre></div>
         <p>Consider a scenario where the second segment is lost.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/tcp-diagram-3.svg" alt="Segment Seq=1501 is lost; segment 2001 arrives out of order; receiver sends duplicate ACK=1501; sender retransmits 1501; receiver acknowledges 2501" style="width:100%;max-width:579px">
+        <img src="../static/tcp-diagram-3.svg" style="width:100%;max-width:579px">
     </div>
     <div class="intro">
         <p>Here, the receiver may buffer segment 3, but it cannot deliver those out-of-order bytes to the application ahead of the missing bytes.</p>
@@ -379,7 +379,7 @@ Measured RTT ≈ 60 ms</code></pre></div>
         <p>Initial window</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/tcp-window-outstanding.svg" alt="Initial window: bytes 1–1000, 1001–2000, 2001–3000 and 3001–4000 are sent; 4,000 bytes can be outstanding" style="width:100%;max-width:720px">
+        <img src="../static/tcp-window-outstanding.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p>The sender transmits bytes <code>1–4000</code>. The receiver then acknowledges the first 2,000 bytes.</p>
@@ -387,7 +387,7 @@ Measured RTT ≈ 60 ms</code></pre></div>
         <p>Window slides forward</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/tcp-window-states.svg" alt="Window slides forward: bytes 1–2000 are ACKed, 2001–4000 are outstanding, 4001–6000 are available to send" style="width:100%;max-width:720px">
+        <img src="../static/tcp-window-states.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p>When the acknowledgment advances to <code>2001</code>, the sender can remove acknowledged bytes from its outstanding-data accounting and transmit new bytes if the effective sending window permits.</p>
@@ -408,7 +408,7 @@ Measured RTT ≈ 60 ms</code></pre></div>
         <p>The receiver announces how much additional data it is currently willing to accept.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/tcp-diagram-4.svg" alt="Flow control: receiver advertises rwnd=3000, sender sends 2,000 bytes, receiver advertises rwnd=1000, then a window update rwnd=4000 after the application reads" style="width:100%;max-width:570px">
+        <img src="../static/tcp-diagram-4.svg" style="width:100%;max-width:570px">
     </div>
     <div class="intro">
         <p>The advertised window is a form of receiver-side credit. It is related to receive-buffer capacity and the amount of data already buffered but not yet consumed.</p>
@@ -520,7 +520,7 @@ Measured RTT ≈ 60 ms</code></pre></div>
         <p>Example: 1,500-byte IPv4 packet</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/tcp-ipv4-packet.svg" alt="Example 1,500-byte IPv4 packet: 20 bytes IP header, 20 bytes TCP header, 1,460 bytes TCP payload" style="width:100%;max-width:720px">
+        <img src="../static/tcp-ipv4-packet.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p>Illustrative sizes for a simple IPv4 packet without options.</p>
@@ -551,7 +551,7 @@ Measured RTT ≈ 60 ms</code></pre></div>
         <p>A typical graceful shutdown uses four control messages.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/tcp-diagram-5.svg" alt="Graceful close: client FIN, server ACK, server FIN, client ACK; client passes FIN-WAIT-1, FIN-WAIT-2 and TIME-WAIT; server passes CLOSE-WAIT and LAST-ACK" style="width:100%;max-width:484px">
+        <img src="../static/tcp-diagram-5.svg" style="width:100%;max-width:484px">
     </div>
     <div class="intro">
         <p>This example assumes the client previously sent five data bytes after its SYN, and the server sent no application data.</p>
@@ -624,7 +624,7 @@ Measured RTT ≈ 60 ms</code></pre></div>
         <p class="minor-heading"><strong>Typical client and server transitions</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/tcp-states.svg" alt="Typical state transitions. Active closer: CLOSED, SYN-SENT, ESTABLISHED, FIN-WAIT-1, FIN-WAIT-2, TIME-WAIT, CLOSED. Passive closer: CLOSED, LISTEN, SYN-RECEIVED, ESTABLISHED, CLOSE-WAIT, LAST-ACK, CLOSED" style="width:100%;max-width:720px">
+        <img src="../static/tcp-states.svg" style="width:100%;max-width:720px">
     </div>
     <div class="intro">
         <p>These are typical paths, not the complete state-transition graph. Simultaneous open and simultaneous close introduce additional transitions.</p>
@@ -691,7 +691,7 @@ read #3 → "ld"</code></pre></div>
         <p>The application primarily interacts with it through sockets.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/tcp-diagram-6.svg" alt="Data path: application writes bytes, socket send buffer, TCP segmentation, flow and congestion control, IP, receiving TCP stack, reassembly, receive buffer, application reads; ACK feedback returns to flow and congestion control" style="width:100%;max-width:511px">
+        <img src="../static/tcp-diagram-6.svg" style="width:100%;max-width:511px">
     </div>
     <div class="intro">
         <p class="minor-heading"><strong>Sender-side processing</strong></p>
@@ -712,7 +712,7 @@ read #3 → "ld"</code></pre></div>
         <p class="minor-heading"><strong>Architecture</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/tcp-diagram-7.svg" alt="Java TCP client and server exchange length-prefixed messages over a TCP connection to 127.0.0.1:9090" style="width:100%;max-width:696px">
+        <img src="../static/tcp-diagram-7.svg" style="width:100%;max-width:696px">
     </div>
     <div class="intro">
         <p class="minor-heading"><strong>TCP server — <code>TcpServer.java</code></strong></p>
@@ -1125,7 +1125,7 @@ Client → Server  [ACK]      Ack=5002</code></pre></div>
     <div class="subheading">TCP in one complete flow</div>
 
     <div class="svg-diagram">
-        <img src="../static/tcp-diagram-8.svg" alt="Complete TCP flow: open socket, handshake, write, segment, apply limits, transmit, check receipt, ACK or retransmit, deliver bytes, repeat, then FIN or abort and close" style="width:100%;max-width:730px">
+        <img src="../static/tcp-diagram-8.svg" style="width:100%;max-width:730px">
     </div>
     <div class="intro">
         <p>Conceptual lifecycle: ACK processing, retransmission, and bidirectional sending happen concurrently in real TCP implementations.</p>

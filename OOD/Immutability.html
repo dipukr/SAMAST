@@ -61,7 +61,7 @@ emp.setSalary(<span class="code-number">90000</span>); <span class="code-comment
         <p>The key idea behind immutability is the difference between <strong>changing an existing object</strong> and <strong>creating a new object</strong>. On the left, a mutable <code>Employee</code> is changed in place and every reference to it sees the new salary. On the right, an immutable <code>BankAccount</code> is never changed: <code>deposit()</code> returns a second object and the original keeps its balance.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/immutability-mutation-vs-replacement.svg" alt="Left: the variable emp refers to one Employee object whose salary changes from 50000 to 90000. Right: original refers to a BankAccount with balance 5000; deposit(2000) creates a second BankAccount with balance 7000, referred to by updated" style="width:100%;max-width:640px">
+        <img src="../static/immutability-mutation-vs-replacement.svg" style="width:100%;max-width:640px">
     </div>
     <div class="intro">
         <p><code>String</code> works the same way. Its methods never change the string; they return a new one.</p>

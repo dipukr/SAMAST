@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p class="minor-heading"><strong>Queue diagram</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-fifo.svg" alt="A queue holding 10, 20, 30, 40: FRONT points at 10, which dequeue (poll) removes; REAR points at 40, after which enqueue (offer) adds; logical order runs from first to last" style="width:100%;max-width:720px">
+        <img src="../static/queue-fifo.svg" style="width:100%;max-width:720px">
     </div>
 
     <div class="intro">
@@ -142,10 +142,10 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>There are four major conceptual types of queues.</p>
     </div>
     <div class="card-grid">
-                <div class="card"><img src="../static/queue-type-linear.svg" alt="Linear queue: elements 1, 2, 3 in a row; elements leave at the front and enter at the rear" style="width:100%;max-width:160px"><div class="card-title">Simple (Linear) Queue</div><p>Follows normal FIFO insertion at rear and deletion at front. Can be implemented with arrays or linked lists.</p></div>
-                <div class="card"><img src="../static/queue-type-circular.svg" alt="Circular queue: storage drawn as a ring of slots that wraps around" style="width:100%;max-width:160px"><div class="card-title">Circular Queue</div><p>Treats the storage as a ring. When the rear reaches the last array index, it can wrap around to index zero. Avoids wasting freed array slots.</p></div>
-                <div class="card"><img src="../static/queue-type-priority.svg" alt="Priority queue: elements H, M and L for high, medium and low priority; the highest priority leaves first" style="width:100%;max-width:160px"><div class="card-title">Priority Queue</div><p>Removes an element according to priority rather than strictly by insertion order. Often implemented using a binary heap.</p></div>
-                <div class="card"><img src="../static/queue-type-deque.svg" alt="Deque: elements 1, 2, 3 with insertion and removal at both the front and the rear" style="width:100%;max-width:160px"><div class="card-title">Double-Ended Queue (Deque)</div><p>Allows insertion and removal at both ends. Useful for sliding windows, caches, and work-stealing algorithms.</p></div>
+                <div class="card"><img src="../static/queue-type-linear.svg" style="width:100%;max-width:160px"><div class="card-title">Simple (Linear) Queue</div><p>Follows normal FIFO insertion at rear and deletion at front. Can be implemented with arrays or linked lists.</p></div>
+                <div class="card"><img src="../static/queue-type-circular.svg" style="width:100%;max-width:160px"><div class="card-title">Circular Queue</div><p>Treats the storage as a ring. When the rear reaches the last array index, it can wrap around to index zero. Avoids wasting freed array slots.</p></div>
+                <div class="card"><img src="../static/queue-type-priority.svg" style="width:100%;max-width:160px"><div class="card-title">Priority Queue</div><p>Removes an element according to priority rather than strictly by insertion order. Often implemented using a binary heap.</p></div>
+                <div class="card"><img src="../static/queue-type-deque.svg" style="width:100%;max-width:160px"><div class="card-title">Double-Ended Queue (Deque)</div><p>Allows insertion and removal at both ends. Useful for sliding windows, caches, and work-stealing algorithms.</p></div>
     </div>
 
     <div class="intro">
@@ -163,21 +163,21 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>Initially:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-linear-empty.svg" alt="Empty array of capacity 5: indexes 0 to 4, all slots empty" style="width:100%;max-width:720px">
+        <img src="../static/queue-linear-empty.svg" style="width:100%;max-width:720px">
     </div>
 
     <div class="intro">
         <p>After inserting <code>10</code>, <code>20</code>, <code>30</code>:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-linear-enqueued.svg" alt="After inserting 10, 20 and 30: indexes 0, 1 and 2 hold 10, 20 and 30; indexes 3 and 4 are empty; front points to index 0 and rear to index 2" style="width:100%;max-width:720px">
+        <img src="../static/queue-linear-enqueued.svg" style="width:100%;max-width:720px">
     </div>
 
     <div class="intro">
         <p>After removing <code>10</code>:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-linear-dequeued.svg" alt="After removing 10: index 0 is now empty, indexes 1 and 2 hold 20 and 30, indexes 3 and 4 are empty; front points to index 1 and rear to index 2" style="width:100%;max-width:720px">
+        <img src="../static/queue-linear-dequeued.svg" style="width:100%;max-width:720px">
     </div>
 
 	<div class="intro">
@@ -231,7 +231,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>For an array of capacity 5, the indices are:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-circular-indexing.svg" alt="Array of capacity 5 with indexes 0 to 4; each step moves +1 to the next index, and index 4 wraps around to index 0; next index = (current index + 1) % 5" style="width:100%;max-width:720px">
+        <img src="../static/queue-circular-indexing.svg" style="width:100%;max-width:720px">
     </div>
 
     <div class="intro">
@@ -326,14 +326,14 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>Notice that the physical array stores:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-circular-physical.svg" alt="Physical array after wrap-around: indexes 0 to 4 hold F, G, C, D and E; front points to index 2, which holds C" style="width:100%;max-width:720px">
+        <img src="../static/queue-circular-physical.svg" style="width:100%;max-width:720px">
     </div>
 
     <div class="intro">
         <p>But the logical queue order is:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-circular-logical.svg" alt="Logical queue order: C, then D, E, F and G; C leaves first" style="width:100%;max-width:720px">
+        <img src="../static/queue-circular-logical.svg" style="width:100%;max-width:720px">
     </div>
 
     <div class="intro">
@@ -485,7 +485,7 @@ front == rear
         <p>Each node contains:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-node.svg" alt="A linked-list node has two fields: DATA, holding the element, and NEXT, a reference to the following node" style="width:100%;max-width:560px">
+        <img src="../static/queue-node.svg" style="width:100%;max-width:560px">
     </div>
 
     <div class="intro">
@@ -494,7 +494,7 @@ front == rear
         <p class="minor-heading"><strong>Linked-list queue diagram</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-linked-list.svg" alt="Linked-list queue: nodes 10, 20, 30, each with data and a next reference; the last next is null; HEAD points at 10, where dequeue happens, and TAIL at 30, where enqueue happens" style="width:100%;max-width:720px">
+        <img src="../static/queue-linked-list.svg" style="width:100%;max-width:720px">
     </div>
 
     <div class="intro">
@@ -577,7 +577,7 @@ front == rear
         <p class="minor-heading"><strong>Diagram: Two-stack queue</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-two-stacks.svg" alt="Two-stack queue: inStack holds 10, 20, 30 with 30 on top; transferring pops each element and pushes it onto outStack, reversing the order so 10 becomes the top" style="width:100%;max-width:720px">
+        <img src="../static/queue-two-stacks.svg" style="width:100%;max-width:720px">
     </div>
 
     <div class="intro">
@@ -585,7 +585,7 @@ front == rear
         <p>The transfer proceeds:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-stack-transfer.svg" alt="Two-stack transfer. Before: inStack holds 10, 20, 30 from bottom to top and outStack is empty. After: inStack is empty and outStack holds 30, 20, 10 from bottom to top, so 10 is on top. Dequeuing then returns 10, 20, 30" style="width:100%;max-width:780px">
+        <img src="../static/queue-stack-transfer.svg" style="width:100%;max-width:780px">
     </div>
 
     <div class="intro">
@@ -663,7 +663,7 @@ front == rear
         <p>If higher numbers indicate higher priority, the processing order would be:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-priority-order.svg" alt="Processing order when higher numbers mean higher priority: Process payment (10), then Generate report (3), Update cache (2) and Send email (1)" style="width:100%;max-width:780px">
+        <img src="../static/queue-priority-order.svg" style="width:100%;max-width:780px">
     </div>
 
     <div class="intro">
@@ -671,8 +671,8 @@ front == rear
         <p class="minor-heading"><strong>Min-heap and max-heap</strong></p>
     </div>
     <div class="card-grid">
-                <div class="card"><div class="card-title">Min-heap</div><img src="../static/queue-min-heap.svg" alt="Min-heap: root 1 with children 3 and 2; node 3 has children 7 and 5" style="width:100%;max-width:250px"><p>Smallest element at root</p></div>
-                <div class="card"><div class="card-title">Max-heap</div><img src="../static/queue-max-heap.svg" alt="Max-heap: root 10 with children 7 and 8; node 7 has children 2 and 5" style="width:100%;max-width:250px"><p>Largest element at root</p></div>
+                <div class="card"><div class="card-title">Min-heap</div><img src="../static/queue-min-heap.svg" style="width:100%;max-width:250px"><p>Smallest element at root</p></div>
+                <div class="card"><div class="card-title">Max-heap</div><img src="../static/queue-max-heap.svg" style="width:100%;max-width:250px"><p>Largest element at root</p></div>
     </div>
 
     <div class="intro">
@@ -725,7 +725,7 @@ front == rear
         <p>Unlike a normal Queue, a Deque supports:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-deque.svg" alt="Deque holding 10, 20 and 30; the Front and Rear ends both support insertion and removal" style="width:100%;max-width:640px">
+        <img src="../static/queue-deque.svg" style="width:100%;max-width:640px">
     </div>
 
     <div class="intro">
@@ -778,7 +778,7 @@ front == rear
         <p>The hierarchy is conceptually:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-hierarchy.svg" alt="Java interface hierarchy: Iterable, then Collection extends Iterable, Queue extends Collection, and Deque extends Queue" style="width:100%;max-width:360px">
+        <img src="../static/queue-hierarchy.svg" style="width:100%;max-width:360px">
     </div>
 
     <div class="intro">
@@ -858,7 +858,7 @@ queue.offer(<span class="code-number">20</span>);
         <p class="minor-heading"><strong>Producer–consumer architecture</strong></p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-producer-consumer.svg" alt="Producer thread puts tasks into a BlockingQueue holding 1, 2, 3; the consumer thread takes them; the queue is a shared, thread-safe task buffer" style="width:100%;max-width:720px">
+        <img src="../static/queue-producer-consumer.svg" style="width:100%;max-width:720px">
     </div>
 
     <div class="intro">
@@ -918,7 +918,7 @@ queue.offer(<span class="code-number">20</span>);
         <p>Suppose the queue capacity is 3.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-blocking-full.svg" alt="BlockingQueue with capacity 3. The producer inserts A, B and C and the queue is full. put(D) blocks. The consumer removes A, leaving B and C. The producer resumes and inserts D, giving B, C, D" style="width:100%;max-width:780px">
+        <img src="../static/queue-blocking-full.svg" style="width:100%;max-width:780px">
     </div>
 
     <div class="intro">
@@ -969,7 +969,7 @@ queue.offer(<span class="code-string">"Task-B"</span>);
         <p>Consider the following graph:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-bfs.svg" alt="Tree for BFS: level 0 is node 1; level 1 is nodes 2 and 3; level 2 is nodes 4, 5, 6 and 7, with 4 and 5 under 2 and 6 and 7 under 3" style="width:100%;max-width:720px">
+        <img src="../static/queue-bfs.svg" style="width:100%;max-width:720px">
     </div>
 
     <div class="intro">
@@ -977,7 +977,7 @@ queue.offer(<span class="code-string">"Task-B"</span>);
         <p>The BFS traversal order, visiting neighbors from left to right, is:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-bfs-order.svg" alt="BFS visit order: 1, 2, 3, 4, 5, 6, 7" style="width:100%;max-width:720px">
+        <img src="../static/queue-bfs-order.svg" style="width:100%;max-width:720px">
     </div>
 
     <div class="intro">
@@ -1171,7 +1171,7 @@ Window size = 3</code></pre>
         <p>For example, inserting <code>10</code>, <code>20</code>, <code>30</code> produces different removal orders:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/queue-removal-orders.svg" alt="Removal order after inserting 10, 20, 30: queue (FIFO) 10, 20, 30; stack (LIFO) 30, 20, 10; max priority queue 30, 20, 10; min priority queue 10, 20, 30" style="width:100%;max-width:620px">
+        <img src="../static/queue-removal-orders.svg" style="width:100%;max-width:620px">
     </div>
 
     <div class="intro">

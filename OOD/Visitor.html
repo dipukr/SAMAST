@@ -80,7 +80,7 @@
         <p>Each product supports an <code>accept</code> method, which receives a visitor and invokes the appropriate <code>visit</code> method.</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/visitor-structure.svg" alt="Book and Electronics implement Product with accept(visitor); each dispatches to ProductVisitor, which declares visit(Book book) and visit(Electronics item)" style="width:100%;max-width:780px">
+        <img src="../static/visitor-structure.svg" style="width:100%;max-width:780px">
     </div>
     <div class="intro">
         <p>Each product delegates the requested operation to a visitor that knows its concrete type.</p>
@@ -382,7 +382,7 @@ Grand Total: 4722.0</code></pre></div>
         <p>Its abstract syntax tree looks like this:</p>
     </div>
     <div class="svg-diagram">
-        <img src="../static/visitor-ast.svg" alt="Expression tree for (2 + 3) * 4: a multiplication node with an addition node (2 and 3) on the left and the number 4 on the right" style="width:100%;max-width:360px">
+        <img src="../static/visitor-ast.svg" style="width:100%;max-width:360px">
     </div>
     <div class="intro">
         <p>An expression tree containing Number, Addition and Multiplication nodes.</p>
