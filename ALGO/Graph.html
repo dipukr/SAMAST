@@ -5219,5 +5219,26 @@ function draw(){let n=$('practice').querySelectorAll('input:checked').length;$('
   new MutationObserver(render).observe(box, { childList: true, subtree: true });
 })();
 </script>
+<script>
+/* Chrome does not stretch an under-brace: draw each one as a brace exactly as wide as the formula above it */
+(() => {
+const NS = 'http://www.w3.org/1998/Math/MathML';
+function braces(root) {
+    for (const mo of [...root.querySelectorAll('munder > mo')].filter(m => m.textContent.trim() === '⏟' && m.previousElementSibling)) {
+        const W = mo.previousElementSibling.getBoundingClientRect().width;
+        if (!W) continue;
+        const cs = getComputedStyle(mo), fs = parseFloat(cs.fontSize), H = Math.round(fs * 0.5);
+        const r = Math.min(H * 0.9, W / 6), sw = Math.max(1, fs * 0.055), y = H / 2, c = sw / 2;
+        const d = `M${c},${c} Q${c},${y} ${r},${y} L${W / 2 - r},${y} Q${W / 2},${y} ${W / 2},${H - c} Q${W / 2},${y} ${W / 2 + r},${y} L${W - r},${y} Q${W - c},${y} ${W - c},${c}`;
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><path d="${d}" fill="none" stroke="${cs.color}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+        const sp = document.createElementNS(NS, 'mspace');
+        sp.setAttribute('width', W + 'px'); sp.setAttribute('height', H + 'px'); sp.setAttribute('depth', '0px');
+        sp.style.background = `url("data:image/svg+xml,${encodeURIComponent(svg)}") no-repeat left top`;
+        mo.replaceWith(sp);
+    }
+}
+document.fonts.ready.then(() => braces(document));
+})();
+</script>
 </body>
 </html>
