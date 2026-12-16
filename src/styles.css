@@ -732,6 +732,29 @@ mtd[columnalign="right"], mtable[columnalign^="right"] > mtr > mtd { justify-ite
     .scenario-layout { grid-template-columns: 1fr; }
 }
 
+@font-face {
+    font-family: "Source Code Pro";
+    src: url("../static/fonts/SourceCodePro-Regular.ttf.woff2") format("woff2");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Source Code Pro";
+    src: url("../static/fonts/SourceCodePro-It.ttf.woff2") format("woff2");
+    font-style: italic;
+    font-display: swap;
+}
+
+:is(.code-block, .code-wrapper, .code-section) pre {
+    font-family: "Source Code Pro", Consolas, "Courier New", monospace;
+    font-size: 16px;
+}
+
+:is(.code-block, .code-wrapper, .code-section) pre code {
+    font-family: inherit;
+    font-size: inherit;
+}
+
 .code-block {
     margin: 10px 0 20px;
     border: 0;
